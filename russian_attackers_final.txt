@@ -1,6 +1,5 @@
 2.60.117.194     # RU  AS12389   PJSC Rostelecom
-2.60.126.118     # RU  AS12389   PJSC Rostelecom
-2.60.244.2       # RU  AS12389   PJSC Rostelecom
+2.61.75.59       # RU  AS12389   PJSC Rostelecom
 2.62.115.110     # RU  AS12389   PJSC Rostelecom
 2.63.200.3       # RU  AS12389   PJSC Rostelecom
 2.63.200.179     # RU  AS12389   PJSC Rostelecom
@@ -8,35 +7,26 @@
 2.63.212.150     # RU  AS12389   PJSC Rostelecom
 2.63.225.186     # UA  AS201776  Miranda-Media Ltd
 2.63.234.130     # UA  AS201776  Miranda-Media Ltd
+5.3.163.93       # RU  AS50542   JSC "ER-Telecom Holding"
 5.8.62.93        # RU  AS216185  Biletik-Onlain LTD
-5.16.60.2        # RU  AS51570   JSC "ER-Telecom Holding"
 5.18.125.11      # RU  AS41733   JSC "ER-Telecom Holding"
 5.23.100.13      # RU  AS8636    MAXnet Systems Ltd.
 5.42.46.137      # RU  AS39493   CJSC Kolomna-Sviaz TV
-5.44.1.72        # RU  AS39812   Closed Joint Stock Company Radiotelephone
 5.44.168.8       # RU  AS34757   Sibirskie Seti Ltd.
 5.44.168.22      # RU  AS34757   Sibirskie Seti Ltd.
 5.44.168.31      # RU  AS34757   Sibirskie Seti Ltd.
 5.44.168.32      # RU  AS34757   Sibirskie Seti Ltd.
-5.44.168.42      # RU  AS34757   Sibirskie Seti Ltd.
-5.44.168.110     # RU  AS34757   Sibirskie Seti Ltd.
 5.44.168.121     # RU  AS34757   Sibirskie Seti Ltd.
-5.44.168.126     # RU  AS34757   Sibirskie Seti Ltd.
 5.44.168.134     # RU  AS34757   Sibirskie Seti Ltd.
 5.44.168.141     # RU  AS34757   Sibirskie Seti Ltd.
-5.44.168.165     # RU  AS34757   Sibirskie Seti Ltd.
-5.44.168.169     # RU  AS34757   Sibirskie Seti Ltd.
 5.44.168.179     # RU  AS34757   Sibirskie Seti Ltd.
 5.44.168.185     # RU  AS34757   Sibirskie Seti Ltd.
 5.44.168.210     # RU  AS34757   Sibirskie Seti Ltd.
-5.44.169.117     # RU  AS34757   Sibirskie Seti Ltd.
 5.44.170.6       # RU  AS41794   Sibirskie Seti Ltd.
 5.44.170.36      # RU  AS41794   Sibirskie Seti Ltd.
 5.44.170.41      # RU  AS41794   Sibirskie Seti Ltd.
-5.44.170.59      # RU  AS41794   Sibirskie Seti Ltd.
 5.44.170.80      # RU  AS41794   Sibirskie Seti Ltd.
 5.44.170.91      # RU  AS41794   Sibirskie Seti Ltd.
-5.44.170.95      # RU  AS41794   Sibirskie Seti Ltd.
 5.44.170.105     # RU  AS41794   Sibirskie Seti Ltd.
 5.44.170.125     # RU  AS41794   Sibirskie Seti Ltd.
 5.44.170.139     # RU  AS41794   Sibirskie Seti Ltd.
@@ -45,73 +35,70 @@
 5.44.170.187     # RU  AS41794   Sibirskie Seti Ltd.
 5.44.170.190     # RU  AS41794   Sibirskie Seti Ltd.
 5.44.172.76      # RU  AS40995   Sibirskie Seti Ltd.
-5.59.50.113      # RU  AS206649  Shamilov Timur Gazimagomedovich
 5.101.78.146     # RU  AS48096   Enterprise Cloud Ltd.
-5.101.157.148    # RU  AS198610  Beget LLC
 5.128.7.198      # RU  AS31200   Novotelecom Ltd
 5.128.26.35      # RU  AS31200   Novotelecom Ltd
-5.128.121.101    # RU  AS31200   Novotelecom Ltd
 5.129.177.62     # RU  AS60119   Ediniy Operator Svyazi LLC
 5.129.178.196    # RU  AS60119   Ediniy Operator Svyazi LLC
-5.129.189.50     # RU  AS60119   Ediniy Operator Svyazi LLC
-5.129.249.39     # RU  AS9123    JSC TIMEWEB
-5.133.76.34      # RU  AS12494   OOO "Post ltd"
-5.133.77.164     # RU  AS12494   OOO "Post ltd"
+5.129.189.12     # RU  AS60119   Ediniy Operator Svyazi LLC
+5.129.220.175    # RU  AS9123    JSC TIMEWEB
+5.130.241.19     # RU  AS31200   Novotelecom Ltd
+5.137.33.159     # RU  AS12389   PJSC Rostelecom
 5.137.234.3      # RU  AS12389   PJSC Rostelecom
+5.140.212.9      # RU  AS12389   PJSC Rostelecom
 5.140.212.144    # RU  AS12389   PJSC Rostelecom
-5.141.88.245     # RU  AS12389   PJSC Rostelecom
 5.143.35.88      # RU  AS12389   PJSC Rostelecom
 5.144.116.236    # RU  AS8359    MTS PJSC
 5.144.119.229    # RU  AS8359    MTS PJSC
-5.144.122.18     # RU  AS8359    MTS PJSC
+5.149.203.58     # RU  AS50477   Svyaz-Energo Ltd.
 5.149.221.152    # UA  AS35816   Lancom Ltd.
 5.164.26.191     # RU  AS52207   JSC "ER-Telecom Holding"
+5.164.160.232    # RU  AS34533   JSC "ER-Telecom Holding"
 5.164.185.191    # RU  AS34533   JSC "ER-Telecom Holding"
 5.165.11.46      # RU  AS51604   JSC "ER-Telecom Holding"
 5.165.19.3       # RU  AS51604   JSC "ER-Telecom Holding"
 5.165.76.76      # RU  AS50542   JSC "ER-Telecom Holding"
 5.166.115.71     # RU  AS50512   JSC "ER-Telecom Holding"
+5.167.17.178     # RU  AS51645   JSC "ER-Telecom Holding"
+5.167.75.13      # RU  AS57026   JSC "ER-Telecom Holding"
 5.167.122.87     # RU  AS57378   JSC "ER-Telecom Holding"
 5.172.6.79       # RU  AS28890   INSYS ISP
 5.172.8.83       # RU  AS28890   INSYS ISP
 5.172.15.35      # RU  AS28890   INSYS ISP
 5.172.16.42      # RU  AS28890   INSYS ISP
 5.172.16.200     # RU  AS28890   INSYS ISP
-5.175.108.179    # RU  AS12389   PJSC Rostelecom
-5.181.2.135      # HR  AS215540  GLOBAL CONNECTIVITY SOLUTIONS LLP
 5.181.211.197    # RU  AS59637   RamSvyazInvest LLC
 5.181.211.200    # RU  AS59637   RamSvyazInvest LLC
 5.182.24.229     # RU  AS43264   RTO-DON LLC
-5.182.24.237     # RU  AS43264   RTO-DON LLC
 5.183.29.231     # RU  AS57334   SPB State Unitary Enterprise "ATS Smolnogo"
 5.188.86.198     # NL  AS49453   Global Layer B.V.
 5.188.86.234     # NL  AS49453   Global Layer B.V.
 5.188.86.235     # NL  AS49453   Global Layer B.V.
+5.188.206.30     # BG  AS200391  KREZ 999 EOOD
 5.188.206.34     # BG  AS200391  KREZ 999 EOOD
 5.189.210.162    # RU  AS8359    MTS PJSC
-5.199.193.153    # RU  AS48642   Joint stock company For
-5.227.31.125     # RU  AS8580    MTS PJSC
-5.227.41.204     # RU  AS8580    MTS PJSC
 5.228.242.20     # RU  AS42610   PJSC Rostelecom
+31.8.10.155      # RU  AS28812   PJSC "Bashinformsvyaz"
 31.8.28.94       # RU  AS28812   PJSC "Bashinformsvyaz"
 31.8.147.25      # RU  AS28812   PJSC "Bashinformsvyaz"
+31.15.20.87      # RU  AS215623  OOO "LUGALINK"
 31.28.9.212      # RU  AS29076   Citytelecom LLC
 31.28.21.167     # RU  AS29076   Citytelecom LLC
-31.28.97.139     # RU  AS48524   INTERRA telecommunications group, Ltd.
+31.28.253.144    # RU  AS35816   Lancom Ltd.
 31.40.50.223     # RU  AS49776   Gorset LLC
 31.41.60.193     # RU  AS197311  LLC "YUGTELSET"
 31.43.215.111    # RU  AS56487   Sotrudnik LTD
-31.44.247.116    # RU  AS50187   BaikalWestCom
+31.44.184.40     # RU  AS197868  LLC Service Telecom
+31.47.135.35     # RU  AS12389   PJSC Rostelecom
 31.128.132.37    # RU  AS51032   LLC POWERNET
 31.129.22.164    # PT  AS215540  GLOBAL CONNECTIVITY SOLUTIONS LLP
 31.129.151.56    # RU  AS51669   Home Computer Networks ltd.
-31.129.155.41    # RU  AS51669   Home Computer Networks ltd.
 31.130.4.165     # RU  AS51032   LLC POWERNET
-31.130.13.43     # RU  AS51032   LLC POWERNET
 31.130.35.29     # RU  AS49583   Kom lan Ltd
 31.130.132.218   # RU  AS57494   Adman LLC
-31.130.137.53    # RU  AS56701   LLC "AVANTA TELECOM"
 31.132.150.124   # RU  AS57044   JSC "ER-Telecom Holding"
+31.135.246.219   # RU  AS210109  LLC "Kurgan-Telecom"
+31.148.244.168   # RU  AS49811   Uzlovaya.net Ltd
 31.173.0.26      # RU  AS25159   PJSC MegaFon
 31.173.0.46      # RU  AS25159   PJSC MegaFon
 31.173.0.140     # RU  AS25159   PJSC MegaFon
@@ -119,7 +106,6 @@
 31.173.2.172     # RU  AS25159   PJSC MegaFon
 31.173.2.182     # RU  AS25159   PJSC MegaFon
 31.173.4.22      # RU  AS25159   PJSC MegaFon
-31.173.6.166     # RU  AS25159   PJSC MegaFon
 31.173.7.121     # RU  AS25159   PJSC MegaFon
 31.173.7.198     # RU  AS25159   PJSC MegaFon
 31.173.7.233     # RU  AS25159   PJSC MegaFon
@@ -131,14 +117,11 @@
 31.173.20.80     # RU  AS25159   PJSC MegaFon
 31.173.21.229    # RU  AS25159   PJSC MegaFon
 31.173.26.16     # RU  AS25159   PJSC MegaFon
-31.173.26.216    # RU  AS25159   PJSC MegaFon
 31.173.29.11     # RU  AS25159   PJSC MegaFon
 31.173.31.33     # RU  AS25159   PJSC MegaFon
 31.173.31.59     # RU  AS25159   PJSC MegaFon
 31.173.31.66     # RU  AS25159   PJSC MegaFon
-31.173.31.109    # RU  AS25159   PJSC MegaFon
 31.173.66.222    # RU  AS25159   PJSC MegaFon
-31.173.67.77     # RU  AS25159   PJSC MegaFon
 31.173.67.115    # RU  AS25159   PJSC MegaFon
 31.173.67.123    # RU  AS25159   PJSC MegaFon
 31.173.67.141    # RU  AS25159   PJSC MegaFon
@@ -149,7 +132,6 @@
 31.173.170.183   # RU  AS31133   PJSC MegaFon
 31.173.224.39    # RU  AS31133   PJSC MegaFon
 31.173.247.254   # RU  AS31205   PJSC MegaFon
-31.180.177.142   # RU  AS12389   PJSC Rostelecom
 31.184.195.244   # RU  AS34665   Petersburg Internet Network ltd.
 31.184.195.246   # RU  AS34665   Petersburg Internet Network ltd.
 31.184.195.248   # RU  AS34665   Petersburg Internet Network ltd.
@@ -158,12 +140,14 @@
 37.28.177.141    # RU  AS25159   PJSC MegaFon
 37.28.180.250    # RU  AS25159   PJSC MegaFon
 37.28.181.9      # RU  AS25159   PJSC MegaFon
-37.28.181.78     # RU  AS25159   PJSC MegaFon
+37.29.17.222     # RU  AS31133   PJSC MegaFon
 37.29.35.70      # RU  AS25159   PJSC MegaFon
 37.29.38.228     # RU  AS25159   PJSC MegaFon
 37.44.42.194     # RU  AS44265   OOO Smoltelecom
+37.44.252.253    # UA  AS201776  Miranda-Media Ltd
 37.72.140.44     # RU  -         -
 37.77.108.185    # RU  AS47586   Business Svyaz
+37.77.110.126    # RU  AS47586   Business Svyaz
 37.77.150.16     # RU  -         -
 37.77.150.71     # RU  -         -
 37.77.150.82     # RU  -         -
@@ -174,16 +158,18 @@
 37.77.150.119    # RU  -         -
 37.77.150.120    # RU  -         -
 37.77.150.124    # RU  -         -
-37.77.150.214    # RU  -         -
 37.77.150.241    # RU  -         -
+37.79.232.82     # RU  AS12389   PJSC Rostelecom
 37.79.241.252    # RU  AS12389   PJSC Rostelecom
 37.110.113.113   # RU  AS42610   PJSC Rostelecom
 37.110.142.162   # RU  AS42610   PJSC Rostelecom
 37.112.63.117    # RU  AS57044   JSC "ER-Telecom Holding"
+37.112.109.205   # RU  AS56420   JSC "ER-Telecom Holding"
 37.112.156.252   # RU  AS51035   JSC "ER-Telecom Holding"
 37.113.19.250    # RU  AS41754   JSC "ER-Telecom Holding"
 37.113.197.155   # RU  AS57044   JSC "ER-Telecom Holding"
 37.113.198.195   # RU  AS57044   JSC "ER-Telecom Holding"
+37.139.39.83     # RU  AS56534   Comfortel Ltd.
 37.139.53.90     # RU  AS34665   Petersburg Internet Network ltd.
 37.139.53.124    # RU  AS34665   Petersburg Internet Network ltd.
 37.139.53.127    # RU  AS34665   Petersburg Internet Network ltd.
@@ -195,30 +181,57 @@
 37.190.61.175    # RU  AS25513   PJSC Moscow city telephone network
 37.192.60.119    # RU  AS31200   Novotelecom Ltd
 37.192.83.10     # RU  AS31200   Novotelecom Ltd
-37.192.124.21    # RU  AS31200   Novotelecom Ltd
+37.192.192.117   # RU  AS31200   Novotelecom Ltd
 37.192.211.74    # RU  AS31200   Novotelecom Ltd
 37.193.194.218   # RU  AS31200   Novotelecom Ltd
 37.194.15.20     # RU  AS31200   Novotelecom Ltd
 37.194.151.24    # RU  AS31200   Novotelecom Ltd
-37.194.204.107   # RU  AS31200   Novotelecom Ltd
-37.194.230.140   # RU  AS31200   Novotelecom Ltd
 37.195.47.168    # RU  AS31200   Novotelecom Ltd
 37.204.22.234    # RU  AS42610   PJSC Rostelecom
 37.204.151.152   # RU  AS42610   PJSC Rostelecom
 37.204.209.136   # RU  AS42610   PJSC Rostelecom
 37.204.228.143   # RU  AS42610   PJSC Rostelecom
-37.232.180.223   # RU  AS12714   PJSC MegaFon
+37.230.158.3     # RU  AS206385  OOO "SPETSTELECOM-YUG"
+37.230.158.5     # RU  AS206385  OOO "SPETSTELECOM-YUG"
+37.230.158.17    # RU  AS206385  OOO "SPETSTELECOM-YUG"
+37.230.158.21    # RU  AS206385  OOO "SPETSTELECOM-YUG"
+37.230.158.25    # RU  AS206385  OOO "SPETSTELECOM-YUG"
+37.230.158.50    # RU  AS206385  OOO "SPETSTELECOM-YUG"
+37.230.158.54    # RU  AS206385  OOO "SPETSTELECOM-YUG"
+37.230.158.66    # RU  AS206385  OOO "SPETSTELECOM-YUG"
+37.230.158.72    # RU  AS206385  OOO "SPETSTELECOM-YUG"
+37.230.158.73    # RU  AS206385  OOO "SPETSTELECOM-YUG"
+37.230.158.75    # RU  AS206385  OOO "SPETSTELECOM-YUG"
+37.230.158.88    # RU  AS206385  OOO "SPETSTELECOM-YUG"
+37.230.158.89    # RU  AS206385  OOO "SPETSTELECOM-YUG"
+37.230.158.93    # RU  AS206385  OOO "SPETSTELECOM-YUG"
+37.230.158.94    # RU  AS206385  OOO "SPETSTELECOM-YUG"
+37.230.158.99    # RU  AS206385  OOO "SPETSTELECOM-YUG"
+37.230.158.100   # RU  AS206385  OOO "SPETSTELECOM-YUG"
+37.230.158.109   # RU  AS206385  OOO "SPETSTELECOM-YUG"
+37.230.158.132   # RU  AS206385  OOO "SPETSTELECOM-YUG"
+37.230.158.147   # RU  AS206385  OOO "SPETSTELECOM-YUG"
+37.230.158.150   # RU  AS206385  OOO "SPETSTELECOM-YUG"
+37.230.158.152   # RU  AS206385  OOO "SPETSTELECOM-YUG"
+37.230.158.155   # RU  AS206385  OOO "SPETSTELECOM-YUG"
+37.230.158.158   # RU  AS206385  OOO "SPETSTELECOM-YUG"
+37.230.158.197   # RU  AS206385  OOO "SPETSTELECOM-YUG"
+37.230.158.241   # RU  AS206385  OOO "SPETSTELECOM-YUG"
+37.230.158.249   # RU  AS206385  OOO "SPETSTELECOM-YUG"
+37.232.129.137   # RU  AS12714   PJSC MegaFon
+37.232.142.225   # RU  AS12714   PJSC MegaFon
 37.232.186.144   # RU  AS12714   PJSC MegaFon
 45.14.20.136     # RU  AS208955  UralNet LLC
 45.15.112.85     # RU  AS12737   KrasPromStroy, LLC
-45.66.14.194     # MD  AS200019  ALEXHOST SRL
 45.66.250.151    # RU  AS213694  INLAN LLC
+45.67.194.149    # RU  AS208803  ACN LLC
+45.83.182.106    # RU  -         -
 45.85.65.109     # RU  AS48995   IE Gilaskhanov Said Visirpashaevich
-45.91.64.6       # RU  AS214664  JSC Buduschee
+45.88.252.26     # RU  AS204144  Comfort XXI Century Ltd.
 45.91.64.7       # RU  AS214664  JSC Buduschee
 45.91.64.10      # RU  AS214664  JSC Buduschee
 45.93.7.148      # RU  AS58096   Viter Evgeniy Vasilevich
-45.95.233.230    # FR  AS215540  GLOBAL CONNECTIVITY SOLUTIONS LLP
+45.94.21.46      # RU  AS201211  LLC "Drugoy Telecom"
 45.130.41.15     # RU  AS198610  Beget LLC
 45.131.43.204    # RU  AS49505   JSC Selectel
 45.131.70.134    # RU  AS57578   Misaka Network, Inc.
@@ -229,32 +242,35 @@
 46.0.121.253     # RU  AS34533   JSC "ER-Telecom Holding"
 46.0.198.28      # RU  AS34533   JSC "ER-Telecom Holding"
 46.8.3.170       # RU  AS56340   Grand Ltd
+46.8.140.22      # RU  AS211399  KPD group OOO
 46.8.145.129     # RU  AS204735  Bobr-Telecom LLC
 46.8.211.133     # RU  AS204490  Kontel LLC
+46.8.239.229     # RU  AS43330   Individual Entrepreneur Dmitriy Fokin
+46.8.242.115     # RU  AS203695  Saypudinov Ayatula
+46.8.242.122     # RU  AS203695  Saypudinov Ayatula
 46.8.242.203     # RU  AS203695  Saypudinov Ayatula
 46.8.246.27      # RU  AS203695  Saypudinov Ayatula
 46.8.246.210     # RU  AS203695  Saypudinov Ayatula
 46.16.34.115     # RU  AS42007   Perviy TSOD LLC
+46.18.204.177    # RU  AS48479   KUBAN-TELECOM Ltd.
 46.36.23.17      # RU  AS48642   Joint stock company For
 46.36.23.119     # RU  AS48642   Joint stock company For
 46.38.61.67      # RU  AS52201   OOO Suntel
-46.39.244.106    # RU  AS29124   Iskratelecom JSC
 46.44.0.185      # RU  AS51369   LLC "TRC FIORD"
 46.44.36.143     # RU  AS51369   LLC "TRC FIORD"
 46.44.38.109     # RU  AS51369   LLC "TRC FIORD"
+46.48.16.111     # RU  AS12668   LLC KomTehCentr
 46.50.148.149    # RU  AS21127   Joint Stock Company TransTeleCom
 46.52.232.89     # RU  AS12389   PJSC Rostelecom
 46.73.24.124     # RU  AS12714   PJSC MegaFon
 46.73.171.202    # RU  AS12714   PJSC MegaFon
 46.138.58.108    # RU  AS25513   PJSC Moscow city telephone network
-46.146.220.53    # RU  AS12768   JSC "ER-Telecom Holding"
 46.146.234.12    # RU  AS12768   JSC "ER-Telecom Holding"
 46.146.238.1     # RU  AS12768   JSC "ER-Telecom Holding"
-46.147.195.11    # RU  AS52207   JSC "ER-Telecom Holding"
 46.149.236.141   # RU  AS52175   Magellan Telecom Kuzbass Ltd.
 46.159.62.86     # RU  AS12389   PJSC Rostelecom
 46.163.187.29    # RU  AS28890   INSYS ISP
-46.165.14.91     # RU  AS49218   Nizhnetagilskie Kompyuternye Seti LLC
+46.166.232.195   # RU  -         -
 46.173.45.180    # RU  AS49120   Gorset Ltd.
 46.174.45.126    # RU  AS34573   Information-Computer Center Oberon Plus, LLC
 46.175.28.249    # RU  AS197460  Zencom LTD
@@ -264,34 +280,35 @@
 46.183.135.88    # RU  AS8749    JSC "Redcom-lnternet"
 46.187.18.230    # RU  AS12714   PJSC MegaFon
 46.187.89.93     # RU  AS12714   PJSC MegaFon
+46.187.89.128    # RU  AS12714   PJSC MegaFon
 46.187.123.253   # RU  AS12714   PJSC MegaFon
 46.188.38.206    # RU  AS8334    LLC SETEL
 46.188.52.59     # RU  AS8334    LLC SETEL
-46.191.141.152   # RU  AS24955   JSC "Ufanet"
-46.191.153.135   # RU  AS24955   JSC "Ufanet"
-46.191.157.187   # RU  AS60095   JSC "Ufanet"
+46.191.152.188   # RU  AS24955   JSC "Ufanet"
+46.191.154.28    # RU  AS24955   JSC "Ufanet"
 46.191.166.35    # RU  AS24955   JSC "Ufanet"
+46.191.188.130   # RU  AS41704   JSC "Ufanet"
+46.191.191.181   # RU  AS41704   JSC "Ufanet"
 46.191.197.143   # RU  AS24955   JSC "Ufanet"
 46.227.210.156   # RU  AS12714   PJSC MegaFon
 46.229.130.163   # RU  AS25159   PJSC MegaFon
 46.229.135.204   # RU  AS31224   PJSC MegaFon
+46.229.184.36    # RU  AS197078  Yarnet Ltd
 46.235.216.230   # RU  AS12389   PJSC Rostelecom
 46.236.177.239   # RU  AS57044   JSC "ER-Telecom Holding"
-46.241.58.133    # RU  AS21127   Joint Stock Company TransTeleCom
-46.241.70.22     # RU  AS21127   Joint Stock Company TransTeleCom
 46.241.114.3     # RU  AS21127   Joint Stock Company TransTeleCom
+46.242.14.130    # RU  AS42610   PJSC Rostelecom
 46.254.24.225    # RU  AS38972   Suhoy Log Intersat Ltd.
+46.254.243.242   # RU  AS5547    JSC Orient-Telecom
 62.3.58.172      # RU  AS212913  FOP Hornostay Mykhaylo Ivanovych
 62.16.103.46     # RU  AS12714   PJSC MegaFon
+62.33.195.146    # RU  AS20485   Joint Stock Company TransTeleCom
 62.33.195.170    # RU  AS20485   Joint Stock Company TransTeleCom
 62.64.6.50       # RU  AS25159   PJSC MegaFon
-62.76.64.90      # RU  AS51054   OOO "TransKom"
 62.76.73.53      # RU  AS207397  EFIR LLC
-62.84.104.234    # RU  AS44927   LLC Telecom MPK
 62.106.117.123   # RU  AS8439    JSC AIST
 62.113.113.162   # RU  AS48282   Hosting technology LTD
 62.118.24.138    # RU  AS8359    MTS PJSC
-62.122.178.96    # RU  AS49120   Gorset Ltd.
 62.122.195.14    # RU  AS49106   Opticom Group AO
 62.148.226.239   # RU  AS12389   PJSC Rostelecom
 62.182.132.94    # RU  AS20632   PJSC MegaFon
@@ -301,48 +318,50 @@
 62.217.186.22    # RU  AS41275   Lovitel LLC
 62.231.20.54     # RU  AS3216    PJSC "Vimpelcom"
 77.40.25.80      # RU  AS12389   PJSC Rostelecom
+77.40.36.0       # RU  AS12389   PJSC Rostelecom
 77.40.89.189     # RU  AS12389   PJSC Rostelecom
-77.51.220.90     # RU  AS25515   PJSC Rostelecom
+77.51.139.119    # RU  AS12389   PJSC Rostelecom
+77.66.187.122    # RU  AS29194   MTS PJSC
 77.66.192.91     # RU  AS8359    MTS PJSC
 77.74.177.114    # RU  AS200107  Kaspersky Lab Switzerland GmbH
 77.74.177.118    # RU  AS200107  Kaspersky Lab Switzerland GmbH
 77.75.14.156     # RU  AS12494   OOO "Post ltd"
-77.75.14.166     # RU  AS12494   OOO "Post ltd"
-77.79.132.88     # RU  AS24955   JSC "Ufanet"
 77.79.134.84     # RU  AS24955   JSC "Ufanet"
-77.83.244.198    # PL  AS16276   OVH SAS
 77.91.88.20      # DE  AS62240   Clouvider
+77.94.103.197    # RU  AS28812   PJSC "Bashinformsvyaz"
+77.94.120.201    # RU  AS28812   PJSC "Bashinformsvyaz"
 77.95.9.20       # RU  AS43020   OPTIC-TELECOM LTD
 77.106.72.106    # RU  AS50512   JSC "ER-Telecom Holding"
+77.120.57.10     # RU  AS200702  Kazakov Viktor Aleksandrovich
 77.121.53.167    # RU  AS205515  Telecommunication Systems LLC
+77.220.50.251    # RU  AS30881   MTS PJSC
 77.221.194.138   # RU  AS42676   Joint Stock Company Smartkom
 77.222.61.181    # RU  AS44112   SpaceWeb Ltd
-77.222.106.78    # RU  AS8369    Intersvyaz-2 JSC
+77.223.66.93     # RU  AS51604   JSC "ER-Telecom Holding"
 77.223.89.151    # RU  AS51604   JSC "ER-Telecom Holding"
 77.236.65.146    # RU  AS41034   Ltd. "SPA"Impulse"
-77.239.252.149   # RU  AS39102   Global Network Management Inc
 77.242.111.214   # RU  AS15493   "Russian company" LLC
-78.25.89.31      # RU  AS31224   PJSC MegaFon
+77.245.213.99    # RU  AS39264   "Region Svyaz Konsalt" LLC
 78.25.122.32     # RU  AS31213   PJSC MegaFon
 78.25.127.202    # RU  AS31195   PJSC MegaFon
 78.25.155.107    # RU  AS39493   CJSC Kolomna-Sviaz TV
+78.29.122.218    # RU  AS12389   PJSC Rostelecom
 78.29.126.253    # RU  AS12389   PJSC Rostelecom
 78.30.250.62     # RU  AS35816   Lancom Ltd.
 78.31.5.36       # RU  AS43728   TELESET+ Ltd
-78.31.5.188      # RU  AS43728   TELESET+ Ltd
+78.31.19.218     # RU  AS43670   New Telecommunication Company Ltd.
 78.31.178.38     # RU  AS41039   Timer, LLC
+78.31.178.42     # RU  AS41039   Timer, LLC
 78.36.4.139      # RU  AS12389   PJSC Rostelecom
 78.36.197.226    # RU  AS12389   PJSC Rostelecom
+78.37.28.194     # RU  AS12389   PJSC Rostelecom
 78.81.178.208    # RU  AS12389   PJSC Rostelecom
-78.85.30.142     # RU  AS12389   PJSC Rostelecom
 78.85.31.68      # RU  AS12389   PJSC Rostelecom
 78.85.49.46      # RU  AS12389   PJSC Rostelecom
 78.107.31.154    # RU  AS8402    PJSC "Vimpelcom"
 78.111.153.179   # RU  AS34351   MTS PJSC
 78.136.223.227   # RU  AS62423   JSC "ER-Telecom Holding"
 78.138.168.46    # RU  AS28840   PJSC "TATTELECOM"
-78.139.97.254    # RU  AS39812   Closed Joint Stock Company Radiotelephone
-78.139.123.119   # RU  AS39812   Closed Joint Stock Company Radiotelephone
 78.153.140.39    # GB  AS202306  HOSTGLOBAL.PLUS LTD
 78.153.140.40    # GB  AS202306  HOSTGLOBAL.PLUS LTD
 78.153.140.43    # GB  AS202306  HOSTGLOBAL.PLUS LTD
@@ -366,17 +385,19 @@
 78.153.140.252   # GB  AS202306  HOSTGLOBAL.PLUS LTD
 78.153.159.66    # RU  AS209759  Moy Telecom LLC
 78.155.201.246   # RU  AS50340   JSC Selectel
+78.158.196.205   # RU  AS48330   Sinev Maksim Viktorovich
 79.98.8.27       # RU  AS44020   Modern Solutions LTD
 79.105.91.236    # RU  AS12389   PJSC Rostelecom
 79.105.152.248   # RU  AS12389   PJSC Rostelecom
-79.110.255.117   # RU  AS47569   Erlang company Ltd.
+79.105.188.114   # RU  AS12389   PJSC Rostelecom
 79.111.13.161    # RU  AS12714   PJSC MegaFon
 79.111.15.23     # RU  AS12714   PJSC MegaFon
 79.111.225.3     # RU  AS12714   PJSC MegaFon
+79.111.253.9     # RU  AS12714   PJSC MegaFon
 79.126.97.128    # RU  AS12389   PJSC Rostelecom
 79.126.114.102   # RU  AS12389   PJSC Rostelecom
+79.132.103.48    # RU  AS15774   Limited Liability Company "TTK-Svyaz"
 79.135.240.99    # RU  AS12389   PJSC Rostelecom
-79.136.131.232   # RU  AS50512   JSC "ER-Telecom Holding"
 79.136.155.199   # RU  AS56981   JSC "ER-Telecom Holding"
 79.137.162.27    # RU  AS12695   LLC Digital Network
 79.137.162.56    # RU  AS12695   LLC Digital Network
@@ -390,21 +411,19 @@
 80.66.66.33      # FI  -         -
 80.66.66.66      # FI  -         -
 80.66.66.68      # FI  -         -
-80.66.66.92      # FI  -         -
 80.66.66.131     # FI  -         -
 80.66.66.210     # FI  -         -
 80.66.66.211     # FI  -         -
 80.66.83.43      # FI  AS216473  Bashinskii Vadim Ruslanovich
 80.66.83.44      # FI  AS216473  Bashinskii Vadim Ruslanovich
-80.66.83.63      # FI  AS216473  Bashinskii Vadim Ruslanovich
 80.66.83.67      # FI  AS216473  Bashinskii Vadim Ruslanovich
 80.66.83.80      # FI  AS216473  Bashinskii Vadim Ruslanovich
+80.68.6.146      # RU  AS21479   PJSC Rostelecom
 80.76.42.121     # RU  AS212913  FOP Hornostay Mykhaylo Ivanovych
 80.76.110.186    # RU  AS51547   LLC Telekonika
 80.87.206.17     # FR  AS16276   OVH SAS
 80.87.206.25     # FR  AS16276   OVH SAS
 80.87.206.86     # FR  AS16276   OVH SAS
-80.87.206.98     # FR  AS16276   OVH SAS
 80.87.206.129    # FR  AS16276   OVH SAS
 80.87.206.130    # FR  AS16276   OVH SAS
 80.87.206.148    # FR  AS16276   OVH SAS
@@ -413,54 +432,54 @@
 80.87.206.194    # FR  AS16276   OVH SAS
 80.87.206.234    # FR  AS16276   OVH SAS
 80.89.130.6      # RU  AS21127   Joint Stock Company TransTeleCom
-80.92.5.24       # RU  AS21191   Joint Stock Company TransTeleCom
 80.95.38.14      # RU  AS12389   PJSC Rostelecom
 80.95.44.200     # RU  AS12389   PJSC Rostelecom
 80.234.65.71     # RU  AS12389   PJSC Rostelecom
-80.234.76.139    # RU  AS12389   PJSC Rostelecom
-80.234.82.78     # RU  AS12389   PJSC Rostelecom
+80.234.78.255    # RU  AS12389   PJSC Rostelecom
 80.237.110.165   # RU  AS20485   Joint Stock Company TransTeleCom
-80.244.42.111    # RU  AS206011  Freedom LLC
-80.244.46.183    # RU  AS206011  Freedom LLC
+80.244.43.135    # RU  AS206011  Freedom LLC
 80.244.46.215    # RU  AS206011  Freedom LLC
 80.244.47.243    # RU  AS206011  Freedom LLC
+80.249.185.244   # RU  AS31376   Smart Telecom Limited
+80.251.48.139    # RU  AS38934   Pride LLC
 80.251.156.20    # RU  AS209024  MTS PJSC
 80.253.235.43    # RU  AS44206   Sibirskie Seti Ltd.
 80.253.235.61    # RU  AS44206   Sibirskie Seti Ltd.
 80.253.235.71    # RU  AS44206   Sibirskie Seti Ltd.
 80.253.235.93    # RU  AS44206   Sibirskie Seti Ltd.
 80.253.235.137   # RU  AS44206   Sibirskie Seti Ltd.
+80.253.235.140   # RU  AS44206   Sibirskie Seti Ltd.
 80.253.235.153   # RU  AS44206   Sibirskie Seti Ltd.
 80.253.235.158   # RU  AS44206   Sibirskie Seti Ltd.
 80.253.235.159   # RU  AS44206   Sibirskie Seti Ltd.
-80.254.104.101   # RU  AS21479   PJSC Rostelecom
 80.254.125.196   # RU  AS21479   PJSC Rostelecom
+81.1.215.62      # RU  AS21127   Joint Stock Company TransTeleCom
 81.4.195.189     # RU  AS15774   Limited Liability Company "TTK-Svyaz"
-81.4.196.78      # RU  AS15774   Limited Liability Company "TTK-Svyaz"
 81.4.255.39      # RU  AS15774   Limited Liability Company "TTK-Svyaz"
 81.5.83.138      # RU  AS25100   Non state educational institution "Educational Scientific and Experimental Center of Moscow Institute of Physics and Technology"
 81.9.29.103      # RU  AS3216    PJSC "Vimpelcom"
 81.22.51.64      # RU  AS39264   "Region Svyaz Konsalt" LLC
 81.23.2.101      # RU  AS31261   PJSC MegaFon
-81.23.125.74     # RU  AS24739   SEVEREN TELECOM
 81.23.153.206    # RU  AS12389   PJSC Rostelecom
 81.24.135.206    # RU  AS20632   PJSC MegaFon
+81.25.70.128     # RU  AS202104  Server-plus LLC
+81.25.78.114     # RU  AS31257   Orion Telecom LLC
 81.28.167.30     # RU  AS8439    JSC AIST
-81.90.31.83      # RU  AS207713  GLOBAL INTERNET SOLUTIONS LLC
+81.162.32.63     # RU  AS49136   Telecommunication networks Ltd
 81.162.108.63    # UA  AS57093   Yalta-TV KOM Ltd.
 81.162.123.144   # RU  AS57093   Yalta-TV KOM Ltd.
-81.163.248.3     # RU  AS51973   Koltushsky Internet Ltd
+81.163.107.166   # RU  AS51645   JSC "ER-Telecom Holding"
 81.200.246.24    # RU  AS41148   Zolotaya Linia JSC.
-81.211.49.215    # RU  AS3216    PJSC "Vimpelcom"
 81.211.72.167    # RU  AS3216    PJSC "Vimpelcom"
 81.211.104.234   # RU  AS3216    PJSC "Vimpelcom"
-82.97.252.227    # RU  AS9123    JSC TIMEWEB
 82.112.46.29     # RU  AS48642   Joint stock company For
+82.112.58.41     # RU  AS48642   Joint stock company For
+82.112.63.3      # RU  AS48642   Joint stock company For
 82.114.226.117   # RU  AS48763   LLC "SMART CENTER"
 82.114.241.98    # RU  AS44552   "Altura" ltd.
 82.116.45.201    # RU  AS30936   RENET COM Ltd.
+82.138.47.90     # RU  AS8732    JSC Comcor
 82.144.74.138    # RU  AS25355   "Intelecom" LLC
-82.146.44.253    # RU  AS29182   JSC IOT
 82.147.84.96     # RU  AS211860  Nerushenko Vyacheslav Nikolaevich
 82.147.84.168    # RU  AS211860  Nerushenko Vyacheslav Nikolaevich
 82.147.84.169    # RU  AS211860  Nerushenko Vyacheslav Nikolaevich
@@ -476,6 +495,7 @@
 82.147.85.101    # RU  AS211860  Nerushenko Vyacheslav Nikolaevich
 82.147.85.103    # RU  AS211860  Nerushenko Vyacheslav Nikolaevich
 82.151.108.228   # RU  AS29456   PJSC Rostelecom
+82.151.118.51    # RU  AS29456   PJSC Rostelecom
 82.151.126.115   # RU  AS29456   PJSC Rostelecom
 82.151.198.148   # RU  AS28890   INSYS ISP
 82.151.209.10    # RU  AS28890   INSYS ISP
@@ -483,43 +503,45 @@
 82.162.56.186    # RU  AS12389   PJSC Rostelecom
 82.162.60.154    # RU  AS12389   PJSC Rostelecom
 82.162.62.182    # RU  AS12389   PJSC Rostelecom
-82.198.175.226   # RU  AS30733   JSC "Globus-Telecom"
 82.200.40.15     # RU  AS21127   Joint Stock Company TransTeleCom
 82.204.185.138   # RU  AS8359    MTS PJSC
 82.208.65.46     # RU  AS12389   PJSC Rostelecom
 82.208.70.243    # RU  AS12389   PJSC Rostelecom
-82.208.107.215   # RU  AS12389   PJSC Rostelecom
+82.208.111.237   # RU  AS12389   PJSC Rostelecom
 82.208.112.249   # RU  AS12389   PJSC Rostelecom
 82.208.113.238   # RU  AS12389   PJSC Rostelecom
+82.208.114.193   # RU  AS12389   PJSC Rostelecom
 82.208.124.192   # RU  AS12389   PJSC Rostelecom
+82.208.125.50    # RU  AS12389   PJSC Rostelecom
 82.208.126.20    # RU  AS12389   PJSC Rostelecom
 82.209.93.56     # RU  AS35728   MTS PJSC
 83.143.156.150   # RU  AS42511   Connect LLC
-83.143.159.147   # RU  AS42511   Connect LLC
 83.149.7.138     # RU  AS31213   PJSC MegaFon
 83.149.29.222    # RU  AS31163   PJSC MegaFon
+83.171.96.21     # RU  AS12389   PJSC Rostelecom
+83.171.96.57     # RU  AS12389   PJSC Rostelecom
+83.171.99.60     # RU  AS12389   PJSC Rostelecom
 83.171.127.82    # RU  AS12389   PJSC Rostelecom
-83.171.225.64    # RU  AS20655   e-Style ISP LLC
+83.172.12.77     # RU  AS56981   JSC "ER-Telecom Holding"
 83.174.218.98    # RU  AS28812   PJSC "Bashinformsvyaz"
 83.217.213.120   # RU  AS48282   Hosting technology LTD
 83.219.1.198     # RU  AS12389   PJSC Rostelecom
+83.219.20.100    # RU  AS12389   PJSC Rostelecom
 83.220.225.7     # RU  AS16345   PJSC "Vimpelcom"
 83.220.245.109   # RU  AS16345   PJSC "Vimpelcom"
-83.221.204.44    # RU  AS21479   PJSC Rostelecom
 83.221.216.214   # RU  AS21479   PJSC Rostelecom
 83.234.162.195   # RU  AS20485   Joint Stock Company TransTeleCom
-83.237.132.102   # RU  AS8359    MTS PJSC
-83.239.62.122    # RU  AS25490   PJSC Rostelecom
+83.234.183.144   # RU  AS20485   Joint Stock Company TransTeleCom
+83.237.72.102    # RU  AS8359    MTS PJSC
 83.239.84.130    # RU  AS25490   PJSC Rostelecom
-83.239.99.95     # RU  AS25490   PJSC Rostelecom
-83.239.158.174   # RU  AS33934   OJSC Volgogradelectrosviaz
-83.239.189.162   # RU  AS33934   OJSC Volgogradelectrosviaz
 83.246.166.110   # RU  AS31364   Joint Stock Company TransTeleCom
 84.22.196.62     # RU  AS21353   JSC "ER-Telecom Holding"
-84.42.46.191     # RU  AS34267   PJSC Rostelecom
+84.42.6.118      # RU  AS21378   PJSC Rostelecom
 84.42.46.199     # RU  AS34267   PJSC Rostelecom
 84.52.103.148    # RU  AS41733   JSC "ER-Telecom Holding"
 84.54.44.204     # RU  AS48282   Hosting technology LTD
+84.54.52.194     # RU  AS42899   Internet Plus LLC
+84.201.146.139   # RU  AS200350  Yandex.Cloud LLC
 84.201.243.44    # RU  AS34590   JSC "ER-Telecom Holding"
 84.244.58.35     # RU  AS8345    JSC "ER-Telecom Holding"
 84.244.58.222    # RU  AS8345    JSC "ER-Telecom Holding"
@@ -527,8 +549,6 @@
 85.12.239.2      # RU  AS28890   INSYS ISP
 85.12.242.146    # RU  AS28890   INSYS ISP
 85.12.248.68     # RU  AS28890   INSYS ISP
-85.21.168.80     # RU  AS8402    PJSC "Vimpelcom"
-85.26.202.102    # RU  AS31133   PJSC MegaFon
 85.26.228.68     # RU  AS31205   PJSC MegaFon
 85.26.230.158    # RU  AS31205   PJSC MegaFon
 85.30.212.23     # RU  AS42610   PJSC Rostelecom
@@ -545,16 +565,19 @@
 85.116.125.191   # RU  AS12389   PJSC Rostelecom
 85.117.76.3      # RU  AS42087   MTS PJSC
 85.140.43.162    # RU  AS8359    MTS PJSC
+85.172.39.179    # RU  AS25490   PJSC Rostelecom
 85.172.170.162   # RU  AS33934   OJSC Volgogradelectrosviaz
-85.173.82.226    # RU  AS33934   OJSC Volgogradelectrosviaz
 85.173.246.83    # RU  AS42362   PJSC Rostelecom
 85.174.82.194    # RU  AS33934   OJSC Volgogradelectrosviaz
+85.175.57.37     # RU  AS12389   PJSC Rostelecom
 85.175.100.132   # RU  AS25490   PJSC Rostelecom
 85.175.194.65    # RU  AS25490   PJSC Rostelecom
-85.192.42.218    # DE  AS210644  AEZA INTERNATIONAL LTD
+85.175.226.124   # RU  AS25490   PJSC Rostelecom
 85.192.49.77     # FI  AS215730  H2NEXUS LTD
-85.192.163.1     # RU  AS12389   PJSC Rostelecom
+85.192.147.108   # RU  AS12389   PJSC Rostelecom
 85.192.184.145   # RU  AS12389   PJSC Rostelecom
+85.193.68.184    # RU  AS34327   JSC E-Publish
+85.193.68.189    # RU  AS34327   JSC E-Publish
 85.193.68.190    # RU  AS34327   JSC E-Publish
 85.193.68.191    # RU  AS34327   JSC E-Publish
 85.193.68.193    # RU  AS34327   JSC E-Publish
@@ -562,7 +585,7 @@
 85.234.119.95    # RU  AS25381   LLC "Svyaztranzit"
 85.235.164.70    # RU  AS8359    MTS PJSC
 85.236.179.198   # RU  AS35032   LLC SIP "NIS"
-85.237.53.179    # RU  AS12389   PJSC Rostelecom
+85.237.55.121    # RU  AS12389   PJSC Rostelecom
 85.237.63.4      # RU  AS12389   PJSC Rostelecom
 85.237.63.7      # RU  AS12389   PJSC Rostelecom
 85.249.0.14      # RU  AS8595    OOO WestCall Ltd.
@@ -574,11 +597,13 @@
 87.103.196.161   # RU  AS12389   PJSC Rostelecom
 87.103.212.16    # RU  AS12389   PJSC Rostelecom
 87.117.3.225     # RU  AS21479   PJSC Rostelecom
+87.117.136.166   # RU  AS41691   CJSC Sumtel
 87.225.88.18     # RU  AS12389   PJSC Rostelecom
 87.226.214.26    # RU  AS12389   PJSC Rostelecom
+87.226.217.110   # RU  AS12389   PJSC Rostelecom
 87.229.254.207   # RU  AS3216    PJSC "Vimpelcom"
-87.245.200.163   # RU  AS57304   JSC "RetnNet"
 87.249.61.131    # RU  AS211291  Tulun-TeleCom Ltd
+87.249.61.176    # RU  AS211291  Tulun-TeleCom Ltd
 87.249.217.36    # RU  AS41925   IZET Chelyabinsk
 87.250.9.98      # RU  AS3226    OOO NI
 87.250.23.19     # RU  AS3226    OOO NI
@@ -589,6 +614,9 @@
 87.251.64.128    # KZ  -         -
 87.251.64.131    # KZ  -         -
 87.251.64.132    # KZ  -         -
+87.251.64.139    # KZ  -         -
+87.251.64.140    # KZ  -         -
+87.251.64.143    # KZ  -         -
 87.251.64.144    # KZ  -         -
 87.251.64.145    # KZ  -         -
 87.251.64.147    # KZ  -         -
@@ -596,104 +624,113 @@
 87.251.64.164    # KZ  -         -
 87.251.79.41     # US  AS400992  ZhouyiSat Communications
 88.84.209.146    # RU  AS21453   Flex Ltd.
+88.85.174.17     # RU  AS24699   PJSC Rostelecom
 88.87.85.199     # RU  AS39435   JSC "ER-Telecom Holding"
 88.135.61.47     # RU  AS47118   MAN net Ltd.
 88.135.118.126   # RU  AS42239   Ltd. "Cypher"
 88.135.120.134   # UA  AS42239   Ltd. "Cypher"
 88.135.121.69    # RU  AS42239   Ltd. "Cypher"
-88.135.123.188   # RU  AS42239   Ltd. "Cypher"
 88.135.123.211   # RU  AS42239   Ltd. "Cypher"
 88.135.125.74    # RU  AS42239   Ltd. "Cypher"
-88.135.125.110   # RU  AS42239   Ltd. "Cypher"
+88.147.138.34    # RU  AS12389   PJSC Rostelecom
 88.147.153.10    # RU  AS12389   PJSC Rostelecom
-88.147.153.106   # RU  AS12389   PJSC Rostelecom
-88.147.168.215   # RU  AS12389   PJSC Rostelecom
-88.200.253.238   # RU  AS12389   PJSC Rostelecom
 88.205.172.170   # RU  AS12389   PJSC Rostelecom
+89.19.193.252    # RU  AS41465   Limited Liability Company VolgoGazTelecom
 89.23.115.80     # RU  AS9123    JSC TIMEWEB
+89.23.120.71     # RU  AS61971   SarLink LLC
 89.23.120.111    # RU  AS61971   SarLink LLC
+89.23.122.126    # RU  AS211134  Intersys Ltd
+89.23.149.125    # RU  AS51032   LLC POWERNET
+89.23.201.70     # RU  AS51042   Klimovsk network Ltd
 89.23.211.246    # RU  AS51042   Klimovsk network Ltd
 89.107.11.87     # RU  AS42668   Nevalink, LLC
 89.107.204.193   # RU  AS29226   JSC Mastertel
+89.109.1.179     # RU  AS12389   PJSC Rostelecom
 89.109.4.236     # RU  AS12389   PJSC Rostelecom
-89.109.8.145     # RU  AS12389   PJSC Rostelecom
-89.109.9.234     # RU  AS12389   PJSC Rostelecom
 89.109.13.197    # RU  AS12389   PJSC Rostelecom
 89.109.34.173    # RU  AS12389   PJSC Rostelecom
-89.109.40.218    # RU  AS12389   PJSC Rostelecom
 89.109.45.243    # RU  AS12389   PJSC Rostelecom
 89.109.50.140    # RU  AS12389   PJSC Rostelecom
 89.109.61.96     # RU  AS12389   PJSC Rostelecom
 89.109.233.181   # RU  AS25515   PJSC Rostelecom
+89.109.233.217   # RU  AS25515   PJSC Rostelecom
 89.111.143.45    # RU  AS39494   JSC "RU-CENTER"
 89.151.188.163   # RU  AS12389   PJSC Rostelecom
 89.175.31.168    # RU  AS8359    MTS PJSC
 89.175.242.178   # RU  AS8359    MTS PJSC
-89.175.254.71    # RU  AS8359    MTS PJSC
+89.179.33.44     # RU  AS8402    PJSC "Vimpelcom"
 89.185.70.17     # RU  AS200613  Imeretinskay Riviera LLC
 89.185.83.21     # RU  AS49418   NETSHIELD LTD
+89.185.91.240    # RU  AS39735   "Permtelecom" Ltd
+89.188.180.33    # RU  AS47860   OOO "OTC"
 89.208.122.213   # RU  AS44555   KONEKT Ltd.
 89.222.189.250   # RU  AS34123   Netorn LLC
 89.222.217.235   # RU  AS50668   Dialog-K LLC
 89.232.92.26     # RU  AS28840   PJSC "TATTELECOM"
-89.232.185.76    # UZ  AS43647   SERVERCORE CIS LLC
+89.237.14.100    # RU  AS20485   Joint Stock Company TransTeleCom
 89.250.170.170   # RU  AS12389   PJSC Rostelecom
-89.251.167.118   # RU  AS44533   Davydov Vladimir Dmitrievich
 89.251.168.166   # RU  AS44533   Davydov Vladimir Dmitrievich
 89.251.171.102   # RU  AS44533   Davydov Vladimir Dmitrievich
-89.253.220.211   # RU  AS41535   LLC "ASTRA CLOUD"
 90.150.68.44     # RU  AS48190   T2 Mobile LLC
 90.150.151.178   # RU  AS12389   PJSC Rostelecom
 90.150.172.17    # RU  AS12389   PJSC Rostelecom
+90.151.105.34    # RU  AS12389   PJSC Rostelecom
+90.151.105.35    # RU  AS12389   PJSC Rostelecom
 90.151.171.108   # RU  AS12389   PJSC Rostelecom
 90.151.171.109   # RU  AS12389   PJSC Rostelecom
-90.188.79.26     # RU  AS12389   PJSC Rostelecom
+90.188.89.165    # RU  AS12389   PJSC Rostelecom
+90.189.138.250   # RU  AS12389   PJSC Rostelecom
 91.102.76.47     # RU  AS39045   Gazprom telecom LLC
 91.109.225.205   # RU  AS58310   "TELEPORT" LLC
 91.122.31.16     # RU  AS12389   PJSC Rostelecom
+91.122.47.165    # RU  AS12389   PJSC Rostelecom
 91.122.200.41    # RU  AS12389   PJSC Rostelecom
-91.132.21.8      # RU  AS33991   Igra-Service LLC
+91.132.104.66    # RU  AS51904   Utex-Telecom LLC
+91.132.107.57    # RU  AS51904   Utex-Telecom LLC
 91.132.196.49    # NL  AS202423  Tyurin Viktor Mihaylovich
-91.132.219.105   # NL  AS44533   Davydov Vladimir Dmitrievich
 91.135.222.196   # RU  AS43720   MTS OJSC
 91.142.73.116    # RU  AS48282   Hosting technology LTD
 91.143.161.208   # RU  AS28890   INSYS ISP
-91.144.130.143   # RU  AS41682   JSC "ER-Telecom Holding"
 91.144.158.62    # RU  AS42116   JSC "ER-Telecom Holding"
 91.144.158.231   # RU  AS42116   JSC "ER-Telecom Holding"
+91.146.28.230    # RU  AS3226    OOO NI
 91.147.40.118    # RU  AS12389   PJSC Rostelecom
 91.185.48.163    # RU  AS8345    JSC "ER-Telecom Holding"
 91.188.196.169   # RU  AS12494   OOO "Post ltd"
 91.193.223.51    # RU  AS42892   PE Filimonov Boris Yurievich
-91.194.190.31    # RU  AS43274   Teleradiocompany Teleos-1 Ltd
 91.197.21.22     # RU  AS57251   LLC Intelcom
 91.202.233.115   # RU  AS200593  PROSPERO OOO
-91.203.197.105   # RU  AS47156   Malnet LTD.
-91.203.237.204   # RU  AS13296   INNOR Ltd.
+91.204.110.67    # RU  AS47379   SITS Ltd
+91.207.239.81    # RU  AS48409   NTK Ltd.
 91.207.239.82    # RU  AS48409   NTK Ltd.
 91.211.236.209   # RU  AS48758   Fibrenet Ltd
 91.213.23.94     # RU  AS49506   GumsNet Ltd
 91.214.123.72    # RU  -         -
-91.214.141.66    # RU  AS199820  PE Dyatlov Sergey Vladimirovich
+91.214.143.65    # RU  AS199820  PE Dyatlov Sergey Vladimirovich
+91.214.223.7     # RU  AS49551   Teleseti Ltd
 91.215.85.33     # RU  AS200593  PROSPERO OOO
 91.215.85.88     # RU  AS200593  PROSPERO OOO
 91.215.108.149   # RU  AS43270   Ryabikov Ivan
 91.218.108.6     # RU  AS35526   Smart Technology LLC
-91.218.246.249   # RU  AS50867   HOSTKEY B.V.
+91.218.117.219   # RU  AS48604   N-Region LLC
 91.219.58.70     # RU  AS197275  Link Telecom NN Ltd.
 91.219.58.221    # RU  AS197275  Link Telecom NN Ltd.
 91.219.138.122   # RU  AS51655   Ilim Telecom Ltd.
 91.219.164.69    # RU  AS51685   Mikron-Media LLC
+91.219.167.155   # RU  AS51685   Mikron-Media LLC
 91.221.177.163   # RU  AS52008   NesterTelecom LLC
+91.225.91.126    # RU  AS49444   Lutacom LLC
 91.228.179.66    # RU  AS49320   Golitsyno Telecom Ltd
 91.231.189.5     # RU  AS212126  Volskiye Kabelniye Seti Ltd.
+91.231.218.133   # RU  AS57354   SYSTEMA Ltd
 91.231.218.149   # RU  AS57354   SYSTEMA Ltd
 91.233.144.177   # RU  AS44492   MKTechnologiya Ltd.
 91.234.48.100    # RU  AS31566   SkyNetwork Ltd.
 91.234.62.215    # RU  AS198367  INKO-Telecom, LLC
+91.235.145.98    # RU  AS57808   SAT-DV LLC
 91.235.147.46    # RU  AS57808   SAT-DV LLC
 91.235.181.138   # RU  AS59533   Lukyanov Evgeniy Vladimirovich PE
-91.236.14.49     # RU  AS198546  Nenyus Dmitry Vladasovich
+91.237.55.161    # RU  AS57988   Foton Company Ltd
 91.237.183.81    # RU  AS58000   Nikita Sergienko
 91.237.200.0     # RU  AS52040   LLC MediaKvant
 91.237.200.1     # RU  AS52040   LLC MediaKvant
@@ -703,7 +740,6 @@
 91.237.200.5     # RU  AS52040   LLC MediaKvant
 91.237.200.6     # RU  AS52040   LLC MediaKvant
 91.237.200.7     # RU  AS52040   LLC MediaKvant
-91.237.200.8     # RU  AS52040   LLC MediaKvant
 91.237.200.9     # RU  AS52040   LLC MediaKvant
 91.237.200.10    # RU  AS52040   LLC MediaKvant
 91.237.200.11    # RU  AS52040   LLC MediaKvant
@@ -713,28 +749,27 @@
 91.237.200.15    # RU  AS52040   LLC MediaKvant
 91.238.24.95     # RU  AS58048   Bezheckaya Internet Company ltd.
 91.238.45.173    # RU  AS39264   "Region Svyaz Konsalt" LLC
-91.240.103.245   # RU  AS50187   BaikalWestCom
+91.239.19.149    # RU  AS50716   Telecom.ru Ltd
 91.240.112.183   # RU  AS59533   Lukyanov Evgeniy Vladimirovich PE
+91.240.112.190   # RU  AS59533   Lukyanov Evgeniy Vladimirovich PE
 91.240.113.167   # RU  AS59533   Lukyanov Evgeniy Vladimirovich PE
 91.241.150.246   # RU  AS43400   NEO-TELEKOM Ltd
 91.243.98.96     # RU  AS61360   Special Engineering and Design Bureau "Orbita" JSC
 91.244.113.178   # RU  AS59591   WIRENET LLC
-91.244.254.84    # RU  AS31566   SkyNetwork Ltd.
+91.247.110.129   # RU  AS6789    CRELCOM LLC
 91.247.149.14    # RU  AS57583   IP Shefer Vitaliy Vyacheslavovich
-92.50.242.2      # RU  AS12389   PJSC Rostelecom
+92.42.8.204      # RU  AS44963   Stavtelecom LLC
 92.63.196.140    # NL  AS202425  IP Volume inc
 92.63.196.192    # NL  AS202425  IP Volume inc
 92.101.31.204    # RU  AS12389   PJSC Rostelecom
-92.119.186.10    # RU  AS211379  Neo-Telecom Plus Ltd.
 92.124.133.35    # RU  AS12389   PJSC Rostelecom
+92.124.142.85    # RU  AS12389   PJSC Rostelecom
 92.126.144.42    # RU  AS12389   PJSC Rostelecom
 92.126.223.175   # RU  AS12389   PJSC Rostelecom
-92.126.255.126   # RU  AS12389   PJSC Rostelecom
 92.127.223.139   # RU  AS12389   PJSC Rostelecom
 92.240.143.242   # RU  AS8439    JSC AIST
-92.240.218.157   # RU  AS39735   "Permtelecom" Ltd
 92.243.163.106   # RU  AS15582   JSC Comcor
-92.248.237.57    # RU  AS51604   JSC "ER-Telecom Holding"
+92.244.229.7     # RU  AS6856    AO IK "Informsvyaz-Chernozemye"
 92.255.190.69    # RU  AS41843   JSC "ER-Telecom Holding"
 93.77.177.71     # RU  AS200350  Yandex.Cloud LLC
 93.88.203.95     # RU  AS213220  Delta Ltd
@@ -742,36 +777,36 @@
 93.90.41.12      # RU  AS12714   PJSC MegaFon
 93.90.227.132    # RU  AS8359    MTS PJSC
 93.94.145.35     # RU  AS44020   Modern Solutions LTD
+93.100.39.116    # RU  AS35807   SkyNet Ltd.
 93.120.227.246   # RU  AS12389   PJSC Rostelecom
-93.120.233.210   # RU  AS12389   PJSC Rostelecom
 93.157.249.218   # RU  AS57128   JSC "Ufanet"
 93.157.251.102   # RU  AS57128   JSC "Ufanet"
 93.159.230.28    # RU  AS200107  Kaspersky Lab Switzerland GmbH
 93.159.230.84    # RU  AS200107  Kaspersky Lab Switzerland GmbH
 93.159.230.85    # RU  AS200107  Kaspersky Lab Switzerland GmbH
 93.170.12.102    # RU  AS213182  CATV System Edver Ltd.
+93.170.52.246    # RU  AS62150   BARS Group JSC
 93.170.101.251   # RU  AS62006   Unecha Television Network Ltd.
+93.171.23.197    # CZ  AS44546   ALFA TELECOM s.r.o.
 93.171.173.14    # RU  AS59825   Infanet Ltd.
 93.171.179.243   # RU  AS62314   Atmospherica Ltd.
 93.171.187.128   # RU  AS210616  SM Ltd.
 93.177.126.187   # RU  AS209059  G COM Ltd.
 93.180.9.240     # RU  AS2848    Federal State Budgetary Educational Institution of Higher Education Lomonosov Moscow State University
 93.182.46.236    # RU  AS41802   Limited Liability Company Kvidex-Telecom
+93.189.145.30    # RU  AS12555   Data-center IMAQLIQ Ltd.
 93.190.110.226   # RU  AS47433   Sibirskie Seti Ltd.
-93.190.205.36    # RU  AS47236   CityLink Ltd
 94.19.235.237    # RU  AS35807   SkyNet Ltd.
 94.25.40.30      # RU  AS12389   PJSC Rostelecom
-94.25.106.27     # RU  AS12389   PJSC Rostelecom
 94.26.128.78     # RU  AS44068   Arbital ISP
 94.29.6.204      # RU  AS25513   PJSC Moscow city telephone network
 94.29.124.70     # RU  AS25513   PJSC Moscow city telephone network
-94.29.126.56     # RU  AS25513   PJSC Moscow city telephone network
 94.41.185.63     # RU  AS41704   JSC "Ufanet"
 94.45.0.38       # RU  AS25513   PJSC Moscow city telephone network
-94.72.8.218      # RU  AS8359    MTS PJSC
 94.72.35.226     # RU  AS8359    MTS PJSC
 94.77.160.3      # RU  AS8359    MTS PJSC
 94.77.160.19     # RU  AS8359    MTS PJSC
+94.77.166.145    # RU  AS8359    MTS PJSC
 94.79.4.5        # RU  AS8732    JSC Comcor
 94.79.7.9        # RU  AS8732    JSC Comcor
 94.79.7.10       # RU  AS8732    JSC Comcor
@@ -782,7 +817,6 @@
 94.79.7.58       # RU  AS8732    JSC Comcor
 94.79.7.63       # RU  AS8732    JSC Comcor
 94.79.7.64       # RU  AS8732    JSC Comcor
-94.79.7.73       # RU  AS8732    JSC Comcor
 94.79.7.75       # RU  AS8732    JSC Comcor
 94.79.7.89       # RU  AS8732    JSC Comcor
 94.79.7.117      # RU  AS8732    JSC Comcor
@@ -795,95 +829,100 @@
 94.125.9.70      # RU  AS31376   Smart Telecom Limited
 94.125.95.122    # RU  AS196797  Joint Stock Company TransTeleCom
 94.136.213.61    # RU  AS30881   MTS PJSC
-94.136.213.162   # RU  AS30881   MTS PJSC
+94.140.229.95    # RU  AS47236   CityLink Ltd
 94.140.246.37    # RU  AS47236   CityLink Ltd
 94.140.246.52    # RU  AS47236   CityLink Ltd
 94.141.161.198   # DE  AS215590  DpkgSoft International Limited
-94.158.115.115   # RU  AS48320   KETIS Ltd.
-94.159.44.234    # RU  AS49531   NetCom-R LLC
+94.143.241.21    # RU  AS42387   Limited Company Svyazservice
+94.154.94.108    # RU  AS49577   PE Romankov Dmitry Vladimirovich
 94.159.47.150    # RU  AS49531   NetCom-R LLC
 94.180.116.54    # RU  AS43478   JSC "ER-Telecom Holding"
 94.180.139.162   # RU  AS41668   JSC "ER-Telecom Holding"
-94.181.95.234    # RU  AS34590   JSC "ER-Telecom Holding"
-94.181.144.96    # RU  AS41754   JSC "ER-Telecom Holding"
 94.190.15.13     # RU  AS48524   INTERRA telecommunications group, Ltd.
 94.190.15.180    # RU  AS48524   INTERRA telecommunications group, Ltd.
 94.190.80.16     # RU  AS48524   INTERRA telecommunications group, Ltd.
 94.190.90.228    # RU  AS48524   INTERRA telecommunications group, Ltd.
 94.198.4.163     # RU  AS48148   SVIAZATOMINFORM, Ltd. Company
 94.228.240.2     # RU  AS15672   OOO Telecom TZ
-94.230.131.115   # RU  AS48642   Joint stock company For
 94.230.135.5     # RU  AS48642   Joint stock company For
+94.230.137.191   # RU  AS48642   Joint stock company For
 94.231.123.142   # RU  AS56420   JSC "ER-Telecom Holding"
 94.231.132.82    # RU  AS49136   Telecommunication networks Ltd
 94.233.25.206    # RU  AS33934   OJSC Volgogradelectrosviaz
 94.233.127.194   # RU  AS33934   OJSC Volgogradelectrosviaz
 94.233.127.218   # RU  AS33934   OJSC Volgogradelectrosviaz
-94.242.160.226   # RU  AS15468   PJSC Rostelecom
+94.243.8.9       # RU  AS8359    MTS PJSC
 94.243.10.13     # RU  AS8359    MTS PJSC
+94.243.10.249    # RU  AS8359    MTS PJSC
 94.243.11.28     # RU  AS8359    MTS PJSC
 94.243.44.158    # RU  AS8359    MTS PJSC
-95.24.30.189     # RU  AS8402    PJSC "Vimpelcom"
-95.24.191.182    # RU  AS8402    PJSC "Vimpelcom"
+94.253.69.15     # RU  AS21453   Flex Ltd.
+95.24.31.122     # RU  AS8402    PJSC "Vimpelcom"
+95.24.138.23     # RU  AS8402    PJSC "Vimpelcom"
+95.24.184.15     # RU  AS8402    PJSC "Vimpelcom"
+95.25.4.253      # RU  AS8402    PJSC "Vimpelcom"
 95.25.58.199     # RU  AS8402    PJSC "Vimpelcom"
 95.25.146.229    # RU  AS8402    PJSC "Vimpelcom"
 95.25.180.55     # RU  AS8402    PJSC "Vimpelcom"
-95.26.63.105     # RU  AS8402    PJSC "Vimpelcom"
+95.26.51.169     # RU  AS8402    PJSC "Vimpelcom"
 95.26.66.252     # RU  AS8402    PJSC "Vimpelcom"
-95.26.108.207    # RU  AS8402    PJSC "Vimpelcom"
+95.26.103.146    # RU  AS8402    PJSC "Vimpelcom"
 95.26.120.67     # RU  AS8402    PJSC "Vimpelcom"
-95.26.144.24     # RU  AS8402    PJSC "Vimpelcom"
+95.26.121.75     # RU  AS8402    PJSC "Vimpelcom"
+95.26.174.223    # RU  AS8402    PJSC "Vimpelcom"
 95.26.197.81     # RU  AS8402    PJSC "Vimpelcom"
-95.27.7.163      # RU  AS8402    PJSC "Vimpelcom"
-95.27.49.88      # RU  AS8402    PJSC "Vimpelcom"
+95.26.244.55     # RU  AS8402    PJSC "Vimpelcom"
+95.26.253.149    # RU  AS8402    PJSC "Vimpelcom"
+95.27.74.194     # RU  AS8402    PJSC "Vimpelcom"
 95.27.82.229     # RU  AS8402    PJSC "Vimpelcom"
-95.27.142.210    # RU  AS8402    PJSC "Vimpelcom"
+95.31.48.66      # RU  AS8402    PJSC "Vimpelcom"
 95.31.161.46     # RU  AS8402    PJSC "Vimpelcom"
 95.31.168.194    # RU  AS8402    PJSC "Vimpelcom"
 95.31.183.156    # RU  AS8402    PJSC "Vimpelcom"
+95.31.206.141    # RU  AS8402    PJSC "Vimpelcom"
 95.32.150.114    # RU  AS12389   PJSC Rostelecom
 95.37.57.40      # RU  AS12389   PJSC Rostelecom
 95.37.246.187    # RU  AS12389   PJSC Rostelecom
-95.46.41.85      # RU  AS64423   Granat Ltd.
 95.46.176.177    # RU  AS201147  DAGSVYAZ TELECOM
+95.46.178.233    # RU  AS201147  DAGSVYAZ TELECOM
+95.46.181.83     # RU  AS201147  DAGSVYAZ TELECOM
 95.46.182.136    # RU  AS201147  DAGSVYAZ TELECOM
-95.47.175.5      # RU  AS60612   Albatros Ltd.
 95.47.175.27     # RU  AS60612   Albatros Ltd.
 95.52.213.6      # RU  AS12389   PJSC Rostelecom
 95.54.25.109     # RU  AS12389   PJSC Rostelecom
 95.66.151.48     # RU  AS35645   Limited Liability Company "VLADINFO"
-95.68.132.11     # RU  AS12389   PJSC Rostelecom
+95.67.214.72     # RU  AS12389   PJSC Rostelecom
 95.70.33.159     # RU  AS12389   PJSC Rostelecom
 95.70.37.249     # RU  AS12389   PJSC Rostelecom
 95.71.140.138    # RU  AS12389   PJSC Rostelecom
+95.78.1.129      # RU  AS42116   JSC "ER-Telecom Holding"
 95.78.250.88     # RU  AS42683   JSC "ER-Telecom Holding"
 95.79.26.121     # RU  AS42682   JSC "ER-Telecom Holding"
-95.79.30.207     # RU  AS42682   JSC "ER-Telecom Holding"
 95.79.57.221     # RU  AS42682   JSC "ER-Telecom Holding"
 95.79.102.121    # RU  AS42682   JSC "ER-Telecom Holding"
 95.79.188.61     # RU  AS42682   JSC "ER-Telecom Holding"
-95.83.154.186    # RU  AS15774   Limited Liability Company "TTK-Svyaz"
+95.79.241.58     # RU  AS42682   JSC "ER-Telecom Holding"
+95.83.31.207     # RU  AS12389   PJSC Rostelecom
 95.84.191.167    # RU  AS42610   PJSC Rostelecom
 95.84.208.42     # RU  AS42610   PJSC Rostelecom
 95.104.175.97    # RU  AS29190   MTS PJSC
-95.104.179.36    # RU  AS8359    MTS PJSC
+95.104.179.93    # RU  AS8359    MTS PJSC
 95.104.247.23    # RU  AS8359    MTS PJSC
 95.105.52.153    # RU  AS24955   JSC "Ufanet"
 95.105.65.221    # RU  AS57128   JSC "Ufanet"
 95.105.71.239    # RU  AS57128   JSC "Ufanet"
+95.105.85.137    # RU  AS39593   JSC "Ufanet"
 95.105.87.192    # RU  AS39593   JSC "Ufanet"
 95.105.114.134   # RU  AS41704   JSC "Ufanet"
-95.107.54.182    # RU  AS41134   PJSC Rostelecom
 95.107.54.216    # RU  AS41134   PJSC Rostelecom
-95.131.72.115    # RU  AS41148   Zolotaya Linia JSC.
+95.129.177.122   # RU  AS48873   as-proxi-com
 95.131.149.228   # RU  AS41275   Lovitel LLC
-95.139.45.79     # RU  AS8359    MTS PJSC
 95.139.180.73    # RU  AS12389   PJSC Rostelecom
-95.139.237.225   # RU  AS12389   PJSC Rostelecom
 95.140.19.34     # RU  AS48739   SPUTNIK LLC
 95.142.47.113    # RU  AS48282   Hosting technology LTD
 95.153.253.172   # RU  AS8359    MTS PJSC
 95.153.254.2     # RU  AS8359    MTS PJSC
+95.154.86.209    # RU  AS44724   Octopusnet LTD
 95.154.152.185   # RU  AS43714   Production co-operative Economic-legal laboratory
 95.154.190.80    # RU  AS43714   Production co-operative Economic-legal laboratory
 95.165.25.233    # RU  AS25513   PJSC Moscow city telephone network
@@ -900,25 +939,22 @@
 95.174.98.68     # RU  AS60246   Consumer Internet Cooperative PG-19
 95.174.115.150   # RU  AS60246   Consumer Internet Cooperative PG-19
 95.174.127.205   # RU  AS60246   Consumer Internet Cooperative PG-19
-95.181.165.137   # RU  AS41719   SKTV Spektr LLC
-95.188.27.45     # RU  AS12389   PJSC Rostelecom
-95.188.79.132    # RU  AS12389   PJSC Rostelecom
 95.188.91.101    # RU  AS12389   PJSC Rostelecom
 95.189.40.145    # RU  AS12389   PJSC Rostelecom
+95.189.101.69    # RU  AS12389   PJSC Rostelecom
 95.189.103.200   # RU  AS12389   PJSC Rostelecom
 95.190.68.136    # RU  AS12389   PJSC Rostelecom
+95.190.165.190   # RU  AS12389   PJSC Rostelecom
 95.213.194.75    # RU  AS49505   JSC Selectel
+95.220.36.202    # RU  AS12714   PJSC MegaFon
 95.220.205.117   # RU  AS12714   PJSC MegaFon
 95.220.210.211   # RU  AS12714   PJSC MegaFon
 95.220.215.62    # RU  AS12714   PJSC MegaFon
 95.220.217.11    # RU  AS12714   PJSC MegaFon
 95.220.221.206   # RU  AS12714   PJSC MegaFon
 95.220.223.214   # RU  AS12714   PJSC MegaFon
+95.221.180.159   # RU  AS12714   PJSC MegaFon
 103.101.85.215   # RU  AS207567  Intezio Worldwide Limited
-104.28.156.66    # RU  AS13335   Cloudflare, Inc.
-104.28.156.67    # RU  AS13335   Cloudflare, Inc.
-104.28.156.68    # RU  AS13335   Cloudflare, Inc.
-104.28.156.69    # RU  AS13335   Cloudflare, Inc.
 104.28.161.35    # RU  AS13335   Cloudflare, Inc.
 104.28.161.36    # RU  AS13335   Cloudflare, Inc.
 104.28.161.38    # RU  AS13335   Cloudflare, Inc.
@@ -927,65 +963,64 @@
 104.28.161.41    # RU  AS13335   Cloudflare, Inc.
 104.28.161.42    # RU  AS13335   Cloudflare, Inc.
 104.28.161.43    # RU  AS13335   Cloudflare, Inc.
-104.28.196.105   # RU  AS13335   Cloudflare, Inc.
 104.28.196.109   # RU  AS13335   Cloudflare, Inc.
+104.28.196.225   # RU  AS13335   Cloudflare, Inc.
 104.28.198.243   # RU  AS13335   Cloudflare, Inc.
 104.28.198.244   # RU  AS13335   Cloudflare, Inc.
-104.28.198.248   # RU  AS13335   Cloudflare, Inc.
+104.28.198.245   # RU  AS13335   Cloudflare, Inc.
 104.28.214.125   # RU  AS13335   Cloudflare, Inc.
-104.28.214.129   # RU  AS13335   Cloudflare, Inc.
+104.28.230.244   # RU  AS13335   Cloudflare, Inc.
+104.28.230.245   # RU  AS13335   Cloudflare, Inc.
 104.28.230.246   # RU  AS13335   Cloudflare, Inc.
 104.28.230.247   # RU  AS13335   Cloudflare, Inc.
 104.28.230.248   # RU  AS13335   Cloudflare, Inc.
 104.28.246.124   # RU  AS13335   Cloudflare, Inc.
 104.28.246.125   # RU  AS13335   Cloudflare, Inc.
-104.28.246.129   # RU  AS13335   Cloudflare, Inc.
 104.28.246.229   # RU  AS13335   Cloudflare, Inc.
+104.28.246.231   # RU  AS13335   Cloudflare, Inc.
+104.28.246.233   # RU  AS13335   Cloudflare, Inc.
 109.63.128.200   # RU  AS12714   PJSC MegaFon
 109.63.143.155   # RU  AS12714   PJSC MegaFon
 109.63.157.141   # RU  AS12714   PJSC MegaFon
 109.63.163.24    # RU  AS12714   PJSC MegaFon
-109.63.165.62    # RU  AS12714   PJSC MegaFon
 109.63.166.137   # RU  AS12714   PJSC MegaFon
 109.63.166.229   # RU  AS12714   PJSC MegaFon
-109.63.171.123   # RU  AS12714   PJSC MegaFon
-109.63.172.130   # RU  AS12714   PJSC MegaFon
 109.63.175.95    # RU  AS12714   PJSC MegaFon
 109.63.185.83    # RU  AS12714   PJSC MegaFon
 109.63.185.222   # RU  AS12714   PJSC MegaFon
+109.63.207.28    # RU  AS12714   PJSC MegaFon
 109.72.231.189   # RU  AS31370   OOO "Gruppa MosLine"
+109.72.235.250   # RU  AS31370   OOO "Gruppa MosLine"
+109.74.129.66    # RU  AS8595    OOO WestCall Ltd.
 109.75.200.103   # RU  AS59815   Kompeatelecom Ltd.
 109.94.87.173    # RU  AS50060   Annet Ltd.
 109.95.100.30    # RU  AS49120   Gorset Ltd.
 109.106.138.63   # RU  AS43727   KVANT TELECOM
 109.110.35.30    # RU  AS196949  Natalia Sergeevna Filicheva
-109.122.197.120  # DE  AS213887  WAIcore Ltd
 109.124.236.36   # RU  AS35032   LLC SIP "NIS"
-109.126.211.48   # RU  AS12389   PJSC Rostelecom
 109.169.148.160  # RU  AS12389   PJSC Rostelecom
 109.169.217.11   # RU  AS12389   PJSC Rostelecom
 109.169.251.70   # RU  AS12389   PJSC Rostelecom
 109.173.38.135   # RU  AS42610   PJSC Rostelecom
 109.173.39.103   # RU  AS42610   PJSC Rostelecom
-109.184.127.20   # RU  AS12389   PJSC Rostelecom
+109.187.176.30   # RU  AS28812   PJSC "Bashinformsvyaz"
 109.187.213.169  # RU  AS28812   PJSC "Bashinformsvyaz"
 109.187.234.189  # RU  AS28812   PJSC "Bashinformsvyaz"
 109.194.108.73   # RU  AS41786   JSC "ER-Telecom Holding"
 109.194.108.203  # RU  AS41786   JSC "ER-Telecom Holding"
-109.195.14.161   # RU  AS50498   JSC "ER-Telecom Holding"
 109.195.19.44    # RU  AS50543   JSC "ER-Telecom Holding"
-109.195.98.241   # RU  AS51604   JSC "ER-Telecom Holding"
 109.195.193.207  # RU  AS39028   JSC "ER-Telecom Holding"
 109.196.65.34    # RU  AS44056   Trytek LLC
-109.196.70.251   # RU  AS44056   Trytek LLC
 109.196.73.80    # RU  AS44056   Trytek LLC
-109.196.77.242   # RU  AS44056   Trytek LLC
 109.196.136.127  # RU  AS61431   TELECOMMUNICATION COMPANY KAMA - LINK LLC.
+109.196.197.118  # RU  AS8359    MTS PJSC
+109.198.118.49   # RU  AS35815   LLC Cifrovie Seti Urala
 109.200.158.7    # RU  AS6789    CRELCOM LLC
 109.200.159.169  # RU  AS6789    CRELCOM LLC
 109.230.162.3    # RU  AS44882   Vsevnet Ltd.
 109.232.104.233  # RU  AS50299   Thyphone Communications LLC
 109.234.13.20    # RU  AS39045   Gazprom telecom LLC
+109.238.86.63    # RU  -         -
 109.238.87.253   # RU  -         -
 109.248.252.175  # RU  AS49478   Provodov.net Ltd.
 109.252.131.213  # RU  AS25513   PJSC Moscow city telephone network
@@ -1009,11 +1044,14 @@
 128.75.252.239   # RU  AS3216    PJSC "Vimpelcom"
 130.49.181.239   # RU  -         -
 130.49.215.84    # NL  AS212835  Shesternin Vladimir Anatolievich
+134.19.159.11    # RU  AS50477   Svyaz-Energo Ltd.
 136.169.214.226  # RU  AS60095   JSC "Ufanet"
+136.234.5.93     # NL  -         -
 141.101.206.93   # RU  AS203190  LLC "Global Link"
 145.249.187.244  # KZ  AS21299   Kar-Tel LLC
 145.255.8.204    # RU  AS24955   JSC "Ufanet"
 145.255.12.39    # RU  AS24955   JSC "Ufanet"
+146.70.52.45     # SE  AS9009    M247 Europe SRL
 146.120.119.172  # RU  AS43330   Individual Entrepreneur Dmitriy Fokin
 146.120.201.20   # RU  AS213624  Net Space LLC
 146.120.201.26   # RU  AS213624  Net Space LLC
@@ -1041,6 +1079,8 @@
 146.158.111.113  # RU  AS210616  SM Ltd.
 146.158.111.121  # RU  AS210616  SM Ltd.
 146.158.111.131  # RU  AS210616  SM Ltd.
+146.158.111.141  # RU  AS210616  SM Ltd.
+146.158.111.143  # RU  AS210616  SM Ltd.
 146.158.111.163  # RU  AS210616  SM Ltd.
 146.158.111.164  # RU  AS210616  SM Ltd.
 146.158.111.166  # RU  AS210616  SM Ltd.
@@ -1060,89 +1100,100 @@
 147.45.35.137    # RU  AS47418   LLS Regional TeleSystems
 147.45.112.144   # DE  AS209132  Alviva Holding Limited
 147.45.112.168   # DE  AS209132  Alviva Holding Limited
-147.45.146.224   # RU  AS9123    JSC TIMEWEB
-147.45.197.169   # DE  AS216127  INTERNATIONAL HOSTING COMPANY LIMITED
-151.0.40.164     # UA  AS211101  Nasteka Maksim Viktorovich
 151.0.42.224     # UA  AS211101  Nasteka Maksim Viktorovich
+151.0.50.166     # RU  AS60246   Consumer Internet Cooperative PG-19
+151.0.50.200     # RU  AS60246   Consumer Internet Cooperative PG-19
 151.0.56.177     # UA  AS211101  Nasteka Maksim Viktorovich
+151.0.58.92      # UA  AS211101  Nasteka Maksim Viktorovich
 151.0.59.65      # UA  AS211101  Nasteka Maksim Viktorovich
 151.252.80.186   # RU  AS30855   Tele-plus LLC
-151.252.84.225   # RU  AS30855   Tele-plus LLC
 152.32.176.68    # RU  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 152.32.178.47    # RU  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 155.212.17.174   # RU  AS3226    OOO NI
+155.212.31.93    # RU  AS3226    OOO NI
 156.229.16.142   # RU  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 156.229.16.165   # RU  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 158.46.50.86     # RU  AS39927   E-Light-Telecom Ltd.
 161.104.28.197   # FR  -         -
 165.154.179.62   # RU  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 165.154.179.204  # RU  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+166.88.33.176    # US  -         -
 176.50.248.71    # RU  AS12389   PJSC Rostelecom
+176.51.85.121    # RU  AS12389   PJSC Rostelecom
+176.52.100.232   # RU  AS29194   MTS PJSC
 176.57.76.206    # RU  AS199634  Yedinaya Setevaya Kompaniya Ltd
 176.62.67.111    # RU  AS47165   Omskie kabelnye seti Ltd.
+176.62.67.134    # RU  AS47165   Omskie kabelnye seti Ltd.
 176.62.84.105    # RU  AS47165   Omskie kabelnye seti Ltd.
 176.77.8.209     # RU  AS12714   PJSC MegaFon
 176.77.12.145    # RU  AS12714   PJSC MegaFon
-176.77.12.149    # RU  AS12714   PJSC MegaFon
+176.77.12.148    # RU  AS12714   PJSC MegaFon
 176.77.15.213    # RU  AS12714   PJSC MegaFon
 176.77.104.23    # RU  AS12714   PJSC MegaFon
-176.96.190.91    # RU  AS213544  OOO TRK "Perspektiva"
+176.97.108.38    # RU  AS47236   CityLink Ltd
 176.97.190.108   # RU  AS57333   KaspiyTelekom Ltd.
 176.99.86.20     # RU  AS44030   Lentel Business Ltd.
+176.99.98.218    # RU  AS208397  INFOSTROY AS
+176.99.107.140   # UA  AS208397  INFOSTROY AS
 176.99.110.229   # UA  AS208397  INFOSTROY AS
 176.99.138.210   # RU  AS35598   INETCOM CARRIER LLC
 176.99.181.160   # RU  AS35598   INETCOM CARRIER LLC
 176.100.243.133  # RU  AS35526   Smart Technology LLC
 176.106.23.112   # RU  AS52043   LLC "Multiservice"
+176.107.249.121  # RU  AS57798   IT-Net ltd.
 176.108.148.105  # RU  AS49821   BAZA.NET LLC
+176.110.251.89   # RU  AS31028   Novoe Kabelnoe Television Ltd.
 176.111.64.38    # RU  AS48725   Agrosvyaz-M Ltd
 176.111.250.237  # RU  AS57988   Foton Company Ltd
 176.112.100.123  # RU  AS198616  MediaKvant Ltd.
 176.112.105.77   # RU  AS198616  MediaKvant Ltd.
 176.112.107.203  # RU  AS198616  MediaKvant Ltd.
 176.112.108.51   # RU  AS198616  MediaKvant Ltd.
-176.112.110.1    # RU  AS198616  MediaKvant Ltd.
 176.112.110.12   # RU  AS198616  MediaKvant Ltd.
 176.112.110.22   # RU  AS198616  MediaKvant Ltd.
 176.112.110.24   # RU  AS198616  MediaKvant Ltd.
 176.112.110.39   # RU  AS198616  MediaKvant Ltd.
+176.112.110.53   # RU  AS198616  MediaKvant Ltd.
 176.112.110.56   # RU  AS198616  MediaKvant Ltd.
+176.112.110.72   # RU  AS198616  MediaKvant Ltd.
 176.112.110.76   # RU  AS198616  MediaKvant Ltd.
 176.112.110.79   # RU  AS198616  MediaKvant Ltd.
+176.112.110.105  # RU  AS198616  MediaKvant Ltd.
+176.112.110.109  # RU  AS198616  MediaKvant Ltd.
 176.112.110.111  # RU  AS198616  MediaKvant Ltd.
 176.112.110.115  # RU  AS198616  MediaKvant Ltd.
+176.112.110.142  # RU  AS198616  MediaKvant Ltd.
 176.112.110.156  # RU  AS198616  MediaKvant Ltd.
 176.112.110.158  # RU  AS198616  MediaKvant Ltd.
+176.112.110.178  # RU  AS198616  MediaKvant Ltd.
 176.112.110.187  # RU  AS198616  MediaKvant Ltd.
 176.112.110.227  # RU  AS198616  MediaKvant Ltd.
 176.112.110.237  # RU  AS198616  MediaKvant Ltd.
-176.112.110.241  # RU  AS198616  MediaKvant Ltd.
-176.112.111.23   # RU  AS198616  MediaKvant Ltd.
-176.115.95.115   # RU  AS196797  Joint Stock Company TransTeleCom
+176.112.110.249  # RU  AS198616  MediaKvant Ltd.
 176.115.139.53   # RU  AS41743   OPTIMASET Ltd.
 176.115.142.81   # RU  AS41743   OPTIMASET Ltd.
+176.115.147.4    # RU  AS197275  Link Telecom NN Ltd.
 176.115.148.135  # RU  AS197275  Link Telecom NN Ltd.
 176.115.207.82   # RU  AS50241   UnitTelecom Ltd
-176.116.59.38    # RU  AS51070   TOKS Ltd
 176.116.178.171  # RU  AS31257   Orion Telecom LLC
-176.116.188.228  # RU  AS50427   Orion Telecom LLC
 176.117.198.8    # RU  AS44484   X-Trim Ltd.
 176.117.202.97   # RU  AS44484   X-Trim Ltd.
 176.117.202.246  # RU  AS44484   X-Trim Ltd.
 176.117.225.62   # RU  AS51645   JSC "ER-Telecom Holding"
 176.118.0.135    # RU  AS205711  Igra-Service LLC
 176.118.0.152    # RU  AS205711  Igra-Service LLC
+176.118.0.164    # RU  AS205711  Igra-Service LLC
 176.118.196.91   # RU  AS209657  Svinin Mihail Yurievich
+176.118.216.170  # RU  AS60042   OnTelecom LLC
 176.118.217.106  # RU  AS60042   OnTelecom LLC
 176.118.242.158  # RU  AS47626   Timer, LLC
 176.118.248.147  # RU  AS47626   Timer, LLC
-176.119.185.234  # RU  AS12389   PJSC Rostelecom
+176.119.185.210  # RU  AS12389   PJSC Rostelecom
 176.120.22.6     # RU  -         -
 176.120.22.36    # RU  -         -
 176.120.22.42    # RU  -         -
 176.120.22.46    # RU  -         -
 176.120.22.61    # RU  -         -
-176.120.22.66    # RU  -         -
 176.120.22.73    # RU  -         -
 176.120.22.92    # RU  -         -
 176.120.22.97    # RU  -         -
@@ -1156,68 +1207,66 @@
 176.121.62.236   # RU  AS199021  Greenline Ltd.
 176.122.205.105  # RU  AS59517   Multistream Ltd.
 176.126.45.106   # RU  AS31430   OOO Suntel
-176.192.192.172  # RU  AS12714   PJSC MegaFon
+176.192.185.64   # RU  AS12714   PJSC MegaFon
 176.192.194.60   # RU  AS12714   PJSC MegaFon
 176.192.194.169  # RU  AS12714   PJSC MegaFon
 176.192.222.93   # RU  AS12714   PJSC MegaFon
+176.193.0.46     # RU  AS12714   PJSC MegaFon
 176.193.114.127  # RU  AS12714   PJSC MegaFon
-176.193.116.23   # RU  AS12714   PJSC MegaFon
-176.193.116.42   # RU  AS12714   PJSC MegaFon
 176.193.117.72   # RU  AS12714   PJSC MegaFon
 176.193.127.51   # RU  AS12714   PJSC MegaFon
-176.193.243.242  # RU  AS12714   PJSC MegaFon
+176.194.25.129   # RU  AS12714   PJSC MegaFon
 176.194.81.16    # RU  AS12714   PJSC MegaFon
 176.196.176.122  # RU  AS39927   E-Light-Telecom Ltd.
 176.196.238.110  # RU  AS39927   E-Light-Telecom Ltd.
 176.208.109.226  # RU  AS12389   PJSC Rostelecom
-176.209.164.70   # RU  AS12389   PJSC Rostelecom
 176.210.122.102  # RU  AS12389   PJSC Rostelecom
 176.212.16.200   # RU  AS51645   JSC "ER-Telecom Holding"
 176.212.107.200  # RU  AS57044   JSC "ER-Telecom Holding"
 176.213.22.81    # RU  AS42682   JSC "ER-Telecom Holding"
-176.213.72.149   # RU  AS50498   JSC "ER-Telecom Holding"
+176.214.191.179  # RU  AS50542   JSC "ER-Telecom Holding"
+176.214.239.64   # RU  AS50498   JSC "ER-Telecom Holding"
 176.215.4.18     # RU  AS51604   JSC "ER-Telecom Holding"
+176.215.20.167   # RU  AS51604   JSC "ER-Telecom Holding"
 176.215.199.70   # RU  AS56377   JSC "ER-Telecom Holding"
-178.17.197.145   # RU  AS213572  TSI Service JSC
+176.215.239.179  # RU  AS51645   JSC "ER-Telecom Holding"
+178.20.43.135    # RU  AS48282   Hosting technology LTD
 178.20.43.173    # RU  AS48282   Hosting technology LTD
 178.20.44.82     # RU  AS48282   Hosting technology LTD
 178.20.44.140    # RU  AS48282   Hosting technology LTD
 178.20.45.128    # RU  AS48282   Hosting technology LTD
 178.20.45.159    # RU  AS48282   Hosting technology LTD
 178.20.45.182    # RU  AS48282   Hosting technology LTD
-178.20.47.39     # RU  AS48282   Hosting technology LTD
 178.35.116.185   # RU  AS12389   PJSC Rostelecom
 178.44.85.114    # RU  AS12389   PJSC Rostelecom
 178.46.128.225   # RU  AS12389   PJSC Rostelecom
+178.46.158.254   # RU  AS12389   PJSC Rostelecom
 178.46.188.203   # RU  AS12389   PJSC Rostelecom
 178.49.6.151     # RU  AS31200   Novotelecom Ltd
-178.49.109.109   # RU  AS31200   Novotelecom Ltd
+178.57.100.38    # RU  AS61403   Sever Telecom JSC
 178.57.116.43    # RU  AS60139   Sever Telecom JSC
 178.65.226.87    # RU  AS12389   PJSC Rostelecom
 178.68.246.148   # RU  AS12389   PJSC Rostelecom
-178.69.224.233   # RU  AS12389   PJSC Rostelecom
+178.69.225.190   # RU  AS12389   PJSC Rostelecom
 178.69.253.204   # RU  AS12389   PJSC Rostelecom
 178.72.115.5     # RU  AS48541   MTS PJSC
-178.74.109.185   # RU  AS15870   Bst Ltd.
 178.74.109.190   # RU  AS15870   Bst Ltd.
 178.78.8.62      # RU  AS34150   JSC "ER-Telecom Holding"
 178.130.133.53   # US  AS63023   GTHost
 178.140.129.139  # RU  AS42610   PJSC Rostelecom
 178.141.240.148  # RU  AS8359    MTS PJSC
+178.141.243.170  # RU  AS8359    MTS PJSC
 178.155.25.69    # RU  AS8359    MTS PJSC
-178.155.26.151   # RU  AS8359    MTS PJSC
 178.163.4.209    # RU  AS8416    InfoLada Ltd
+178.163.28.148   # RU  AS8416    InfoLada Ltd
 178.169.109.74   # RU  AS39785   Axioma, LLC
-178.170.169.20   # RU  AS204277  Megalink LLC
+178.170.165.85   # RU  AS51444   IT Lite LLC
 178.170.251.102  # RU  AS207676  Best Line Ltd.
-178.170.253.81   # RU  AS206385  OOO "SPETSTELECOM-YUG"
 178.176.59.20    # RU  AS31208   PJSC MegaFon
 178.176.66.131   # RU  AS31133   PJSC MegaFon
 178.176.229.36   # RU  AS24866   Cloud Megafon
-178.178.103.73   # RU  AS31133   PJSC MegaFon
+178.178.103.65   # RU  AS31133   PJSC MegaFon
 178.178.103.146  # RU  AS31133   PJSC MegaFon
-178.178.115.117  # RU  AS31133   PJSC MegaFon
-178.178.120.135  # RU  AS31133   PJSC MegaFon
 178.178.194.123  # RU  AS25159   PJSC MegaFon
 178.178.194.126  # RU  AS25159   PJSC MegaFon
 178.178.194.128  # RU  AS25159   PJSC MegaFon
@@ -1240,14 +1289,13 @@
 178.178.222.60   # RU  AS25159   PJSC MegaFon
 178.178.222.61   # RU  AS25159   PJSC MegaFon
 178.185.223.124  # RU  AS12389   PJSC Rostelecom
-178.204.27.13    # RU  AS28840   PJSC "TATTELECOM"
-178.204.65.136   # RU  AS28840   PJSC "TATTELECOM"
+178.187.245.250  # RU  AS12389   PJSC Rostelecom
 178.204.71.251   # RU  AS28840   PJSC "TATTELECOM"
 178.204.72.10    # RU  AS28840   PJSC "TATTELECOM"
-178.204.235.107  # RU  AS28840   PJSC "TATTELECOM"
-178.205.84.216   # RU  AS28840   PJSC "TATTELECOM"
+178.206.194.63   # RU  AS28840   PJSC "TATTELECOM"
 178.206.194.231  # RU  AS28840   PJSC "TATTELECOM"
 178.206.231.147  # RU  AS28840   PJSC "TATTELECOM"
+178.207.79.247   # RU  AS28840   PJSC "TATTELECOM"
 178.207.90.150   # RU  AS28840   PJSC "TATTELECOM"
 178.208.132.74   # RU  AS8732    JSC Comcor
 178.209.118.38   # RU  AS8595    OOO WestCall Ltd.
@@ -1263,20 +1311,24 @@
 178.236.132.185  # RU  AS44843   MSS LLC.
 178.248.4.175    # RU  AS60246   Consumer Internet Cooperative PG-19
 178.248.4.244    # RU  AS60246   Consumer Internet Cooperative PG-19
-185.9.73.43      # RU  AS47321   Autonomous Non-Profit Organization "Institute of Engineering Physics"
+178.248.6.214    # RU  AS60246   Consumer Internet Cooperative PG-19
+178.251.140.3    # RU  AS31363   JSC "ER-Telecom Holding"
+178.255.251.249  # RU  AS41148   Zolotaya Linia JSC.
 185.9.75.173     # RU  AS47321   Autonomous Non-Profit Organization "Institute of Engineering Physics"
 185.9.76.204     # RU  AS61068   OOO "NECSTEL"
 185.9.184.157    # RU  AS60246   Consumer Internet Cooperative PG-19
+185.9.186.88     # RU  AS60246   Consumer Internet Cooperative PG-19
+185.12.125.8     # RU  AS50214   QWARTA LLC
+185.12.125.15    # RU  AS50214   QWARTA LLC
+185.12.125.19    # RU  AS50214   QWARTA LLC
+185.12.127.8     # RU  AS50214   QWARTA LLC
 185.12.230.166   # RU  AS8369    Intersvyaz-2 JSC
 185.14.4.3       # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.11      # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.14      # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.27      # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.44      # RU  AS62040   Innovative Telecommunications LLC
-185.14.4.46      # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.68      # RU  AS62040   Innovative Telecommunications LLC
-185.14.4.71      # RU  AS62040   Innovative Telecommunications LLC
-185.14.4.76      # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.77      # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.88      # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.90      # RU  AS62040   Innovative Telecommunications LLC
@@ -1293,32 +1345,36 @@
 185.14.4.243     # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.250     # RU  AS62040   Innovative Telecommunications LLC
 185.14.4.253     # RU  AS62040   Innovative Telecommunications LLC
+185.14.5.223     # RU  AS42482   Informational-measuring systems Ltd.
+185.15.38.101    # RU  AS203451  K-telekom LLC
 185.16.214.226   # RU  AS61400   Start2 LLC
-185.16.215.71    # RU  AS61400   Start2 LLC
 185.23.34.56     # RU  AS198610  Beget LLC
 185.26.113.37    # RU  AS48287   JSC "RU-CENTER"
 185.27.211.249   # RU  AS47156   Malnet LTD.
 185.33.230.201   # RU  AS58096   Viter Evgeniy Vasilevich
 185.33.236.141   # RU  AS48441   MagLAN LLC
+185.37.56.52     # RU  AS51645   JSC "ER-Telecom Holding"
+185.37.57.214    # RU  AS51645   JSC "ER-Telecom Holding"
+185.41.205.215   # RU  AS204144  Comfort XXI Century Ltd.
 185.41.207.187   # RU  AS60740   Joint-Stock company "Arctictelecom"
 185.42.40.133    # RU  AS59815   Kompeatelecom Ltd.
 185.49.243.94    # RU  AS62040   Innovative Telecommunications LLC
 185.49.243.111   # RU  AS62040   Innovative Telecommunications LLC
+185.50.25.47     # RU  AS198610  Beget LLC
 185.50.148.159   # RU  AS208780  Andial Ltd.
-185.54.177.161   # RU  AS202011  ENPLUS TELECOM
 185.54.179.1     # RU  AS202011  ENPLUS TELECOM
 185.64.7.15      # UA  AS6789    CRELCOM LLC
 185.64.7.81      # UA  AS6789    CRELCOM LLC
-185.64.228.162   # RU  AS62130   LLC "Trans Analitica"
-185.73.16.102    # RU  AS201211  LLC "Drugoy Telecom"
+185.73.16.109    # RU  AS201211  LLC "Drugoy Telecom"
 185.75.180.149   # RU  AS25341   "Nauchno proizvodstvennaya Firma "Raspredelennaya Obrabotka Informacii" LLC
 185.75.181.87    # RU  AS25341   "Nauchno proizvodstvennaya Firma "Raspredelennaya Obrabotka Informacii" LLC
 185.76.82.47     # UA  AS200420  "MEGA-NET" LLC
 185.82.246.175   # RU  AS12737   KrasPromStroy, LLC
-185.82.247.207   # RU  AS12737   KrasPromStroy, LLC
-185.84.188.116   # RU  AS201135  Dream Net Ltd
+185.84.189.98    # RU  AS201135  Dream Net Ltd
 185.84.189.112   # RU  AS201135  Dream Net Ltd
 185.90.101.64    # RU  AS47236   CityLink Ltd
+185.92.138.35    # RU  AS203451  K-telekom LLC
+185.92.138.38    # RU  AS203451  K-telekom LLC
 185.92.139.192   # UA  AS203451  K-telekom LLC
 185.94.111.1     # RU  AS51115   HLL LLC
 185.95.104.218   # RU  AS200802  Prime-Service LLC
@@ -1339,6 +1395,7 @@
 185.99.5.176     # GE  AS50257   JV A-Mobile Ltd.
 185.99.5.222     # GE  AS50257   JV A-Mobile Ltd.
 185.99.5.235     # GE  AS50257   JV A-Mobile Ltd.
+185.99.5.239     # GE  AS50257   JV A-Mobile Ltd.
 185.99.6.18      # GE  AS50257   JV A-Mobile Ltd.
 185.99.6.35      # GE  AS50257   JV A-Mobile Ltd.
 185.99.6.46      # GE  AS50257   JV A-Mobile Ltd.
@@ -1350,7 +1407,9 @@
 185.99.6.101     # GE  AS50257   JV A-Mobile Ltd.
 185.99.6.102     # GE  AS50257   JV A-Mobile Ltd.
 185.99.6.120     # GE  AS50257   JV A-Mobile Ltd.
+185.99.6.132     # GE  AS50257   JV A-Mobile Ltd.
 185.99.6.133     # GE  AS50257   JV A-Mobile Ltd.
+185.99.6.138     # GE  AS50257   JV A-Mobile Ltd.
 185.99.6.159     # GE  AS50257   JV A-Mobile Ltd.
 185.99.6.165     # GE  AS50257   JV A-Mobile Ltd.
 185.99.6.179     # GE  AS50257   JV A-Mobile Ltd.
@@ -1359,11 +1418,9 @@
 185.99.6.244     # GE  AS50257   JV A-Mobile Ltd.
 185.99.7.65      # GE  AS50257   JV A-Mobile Ltd.
 185.99.7.73      # GE  AS50257   JV A-Mobile Ltd.
-185.100.27.203   # RU  AS60747   MODUS LLC
 185.104.215.159  # UA  AS6789    CRELCOM LLC
 185.108.19.39    # RU  AS205226  MediaNet LLC
-185.108.22.237   # RU  AS48293   Uniontel Ltd
-185.109.211.9    # UA  AS6789    CRELCOM LLC
+185.109.205.103  # UA  AS6789    CRELCOM LLC
 185.115.95.5     # RU  AS29226   JSC Mastertel
 185.117.102.136  # UA  AS6789    CRELCOM LLC
 185.119.3.231    # RU  AS8492    "OBIT" Ltd.
@@ -1378,39 +1435,45 @@
 185.120.89.96    # RU  AS197152  Comfort XXI Century Ltd.
 185.120.89.120   # RU  AS197152  Comfort XXI Century Ltd.
 185.124.154.244  # RU  AS12737   KrasPromStroy, LLC
-185.130.232.183  # RU  AS48149   Ivanteevskie telecommunicacii Ltd
 185.135.151.120  # RU  AS8636    MAXnet Systems Ltd.
 185.145.124.170  # RU  AS50254   Sky Engineering LLC
 185.151.128.79   # RU  AS51522   ONLINE LLC
+185.151.130.198  # RU  AS51522   ONLINE LLC
 185.160.37.23    # RU  AS208720  RegionInfoCom LLC
 185.162.233.67   # RU  AS34665   Petersburg Internet Network ltd.
-185.162.233.81   # RU  AS34665   Petersburg Internet Network ltd.
-185.167.120.162  # RU  AS207056  Maloe Innovacionnoe Predpriyatie Bonch IT LLC
 185.169.103.243  # RU  AS12389   PJSC Rostelecom
-185.173.112.98   # RU  AS51522   ONLINE LLC
 185.175.225.65   # US  AS209372  WS Telecom Inc
 185.177.112.147  # RU  AS49755   LLC SvyazTelecom
-185.180.109.243  # NL  AS202423  Tyurin Viktor Mihaylovich
+185.177.218.9    # RU  AS57494   Adman LLC
 185.183.15.58    # RU  AS43886   UTEL Ltd
 185.185.58.200   # RU  AS48614   ITSOFT LLC
+185.186.233.189  # RU  AS6789    CRELCOM LLC
 185.189.103.188  # RU  AS47895   LTD "Erline"
+185.190.181.177  # RU  AS214631  Umniy Dom LLC
+185.191.59.216   # RU  AS50473   Altagen JSC
+185.199.160.239  # RU  AS205998  Skytel LLC
 185.205.237.128  # UA  AS205236  ISP Gipercom
 185.209.84.234   # RU  AS57578   Misaka Network, Inc.
 185.219.41.236   # RU  AS211642  AdminVPS OOO
+185.221.44.49    # RU  AS210135  Yug-Telecom-K Ltd.
+185.228.133.4    # GE  AS57354   SYSTEMA Ltd
 185.228.133.6    # GE  AS57354   SYSTEMA Ltd
+185.228.133.8    # GE  AS57354   SYSTEMA Ltd
+185.228.133.12   # GE  AS57354   SYSTEMA Ltd
 185.228.133.19   # GE  AS57354   SYSTEMA Ltd
 185.228.133.20   # GE  AS57354   SYSTEMA Ltd
 185.228.133.23   # GE  AS57354   SYSTEMA Ltd
 185.228.133.29   # GE  AS57354   SYSTEMA Ltd
+185.228.133.30   # GE  AS57354   SYSTEMA Ltd
 185.228.133.52   # GE  AS57354   SYSTEMA Ltd
 185.228.133.58   # GE  AS57354   SYSTEMA Ltd
 185.228.133.62   # GE  AS57354   SYSTEMA Ltd
 185.228.133.65   # GE  AS57354   SYSTEMA Ltd
 185.228.133.66   # GE  AS57354   SYSTEMA Ltd
+185.228.133.85   # GE  AS57354   SYSTEMA Ltd
 185.228.133.93   # GE  AS57354   SYSTEMA Ltd
-185.228.133.101  # GE  AS57354   SYSTEMA Ltd
 185.228.133.115  # GE  AS57354   SYSTEMA Ltd
-185.228.133.117  # GE  AS57354   SYSTEMA Ltd
+185.228.133.116  # GE  AS57354   SYSTEMA Ltd
 185.228.133.132  # GE  AS57354   SYSTEMA Ltd
 185.228.133.135  # GE  AS57354   SYSTEMA Ltd
 185.228.133.145  # GE  AS57354   SYSTEMA Ltd
@@ -1420,58 +1483,67 @@
 185.228.133.173  # GE  AS57354   SYSTEMA Ltd
 185.228.133.229  # GE  AS57354   SYSTEMA Ltd
 185.228.133.230  # GE  AS57354   SYSTEMA Ltd
-185.228.133.236  # GE  AS57354   SYSTEMA Ltd
+185.228.133.241  # GE  AS57354   SYSTEMA Ltd
 185.228.133.255  # GE  AS57354   SYSTEMA Ltd
+185.228.135.137  # GE  AS57354   SYSTEMA Ltd
 185.231.155.169  # RU  AS48282   Hosting technology LTD
 185.233.3.95     # KZ  AS48096   Enterprise Cloud Ltd.
-185.236.20.130   # NL  AS215540  GLOBAL CONNECTIVITY SOLUTIONS LLP
 185.239.117.109  # RU  AS44533   Davydov Vladimir Dmitrievich
+185.241.111.123  # RU  AS211778  IntarmIT LLC
 185.245.184.230  # RU  AS62241   ForestNet ISP
-185.247.141.86   # FI  AS51765   Oy Creanova Hosting Solutions Ltd.
 188.0.166.185    # RU  AS49724   JSC Vainah Telecom
 188.17.229.3     # RU  AS12389   PJSC Rostelecom
 188.32.104.175   # RU  AS42610   PJSC Rostelecom
 188.35.21.113    # RU  AS42148   Beirel Telecom LLC
+188.43.184.185   # RU  AS20485   Joint Stock Company TransTeleCom
+188.43.204.45    # RU  AS20485   Joint Stock Company TransTeleCom
 188.43.232.65    # RU  AS20485   Joint Stock Company TransTeleCom
+188.43.238.25    # RU  AS20485   Joint Stock Company TransTeleCom
+188.43.245.85    # RU  AS20485   Joint Stock Company TransTeleCom
+188.43.245.209   # RU  AS20485   Joint Stock Company TransTeleCom
 188.68.82.114    # RU  AS39406   Convex Zarecny
+188.93.246.182   # RU  AS31376   Smart Telecom Limited
 188.113.135.223  # RU  AS51004   Sakhalin Cable Telesystems Ltd
 188.113.182.218  # RU  AS51004   Sakhalin Cable Telesystems Ltd
 188.114.194.49   # RU  AS6789    CRELCOM LLC
-188.120.242.118  # RU  AS29182   JSC IOT
 188.123.58.173   # RU  AS29072   Regional Digital Telecommunication Company LLC
+188.128.73.58    # RU  AS12389   PJSC Rostelecom
 188.130.148.12   # RU  AS60873   Alliance Communications Ltd
+188.133.157.248  # RU  AS21353   JSC "ER-Telecom Holding"
 188.134.90.60    # RU  AS41733   JSC "ER-Telecom Holding"
-188.168.69.109   # RU  AS15774   Limited Liability Company "TTK-Svyaz"
 188.168.82.229   # RU  AS15774   Limited Liability Company "TTK-Svyaz"
 188.168.86.6     # RU  AS15774   Limited Liability Company "TTK-Svyaz"
 188.168.252.240  # RU  AS15774   Limited Liability Company "TTK-Svyaz"
 188.170.33.111   # RU  AS25159   PJSC MegaFon
 188.170.53.175   # RU  AS31208   PJSC MegaFon
 188.170.120.122  # RU  AS29648   PJSC MegaFon
-188.170.245.10   # RU  AS50928   PJSC MegaFon
 188.170.245.67   # RU  AS50928   PJSC MegaFon
-188.190.153.24   # RU  AS56407   Zhigulevsk Cable Network LLC
+188.186.221.77   # RU  AS42683   JSC "ER-Telecom Holding"
+188.187.62.12    # RU  AS51570   JSC "ER-Telecom Holding"
+188.187.143.71   # RU  AS59713   JSC "ER-Telecom Holding"
 188.191.20.54    # RU  AS196705  Ardinvest LTD
 188.191.21.25    # UA  AS196705  Ardinvest LTD
 188.191.21.114   # RU  AS196705  Ardinvest LTD
 188.191.22.28    # RU  AS196705  Ardinvest LTD
 188.191.165.234  # RU  AS50577   Intelsc Ltd.
-188.225.73.176   # RU  AS9123    JSC TIMEWEB
-188.227.111.138  # RU  AS35000   JSC "Severen-Telecom"
+188.232.14.112   # RU  AS50543   JSC "ER-Telecom Holding"
 188.232.146.97   # RU  AS41843   JSC "ER-Telecom Holding"
 188.232.206.51   # RU  AS41843   JSC "ER-Telecom Holding"
+188.232.219.157  # RU  AS41843   JSC "ER-Telecom Holding"
 188.233.88.160   # RU  AS39435   JSC "ER-Telecom Holding"
+188.234.165.67   # RU  AS56981   JSC "ER-Telecom Holding"
+188.235.6.87     # RU  AS50542   JSC "ER-Telecom Holding"
 188.242.28.1     # RU  AS35807   SkyNet Ltd.
 188.242.178.245  # RU  AS35807   SkyNet Ltd.
+188.243.176.77   # RU  AS35807   SkyNet Ltd.
 188.246.181.22   # RU  AS8595    OOO WestCall Ltd.
 188.247.43.42    # RU  AS39442   JSC RDE "Unico"
 188.254.14.138   # RU  AS12389   PJSC Rostelecom
 188.254.50.86    # RU  AS12389   PJSC Rostelecom
-192.144.4.151    # RU  AS56529   RuaD-Group LLC
+188.254.51.67    # RU  AS12389   PJSC Rostelecom
 192.144.4.157    # RU  AS56529   RuaD-Group LLC
 193.0.150.140    # RU  AS47586   Business Svyaz
 193.0.155.56     # RU  AS198758  Firma Svyaz Ltd.
-193.3.23.212     # RU  AS212913  FOP Hornostay Mykhaylo Ivanovych
 193.3.23.253     # RU  AS212913  FOP Hornostay Mykhaylo Ivanovych
 193.3.40.105     # NL  AS44533   Davydov Vladimir Dmitrievich
 193.24.123.94    # RU  AS200593  PROSPERO OOO
@@ -1480,23 +1552,20 @@
 193.47.241.104   # RU  AS44533   Davydov Vladimir Dmitrievich
 193.56.65.188    # UA  AS201776  Miranda-Media Ltd
 193.105.131.7    # RU  AS57842   UralKonnektServis LLC
-193.106.185.174  # RU  AS42238   Bospor-Telecom LLC
 193.107.150.180  # RU  AS49120   Gorset Ltd.
 193.143.1.66     # RU  AS198953  Proton66 OOO
 193.143.1.67     # RU  AS198953  Proton66 OOO
 193.143.1.73     # RU  AS198953  Proton66 OOO
 193.143.1.170    # RU  AS198953  Proton66 OOO
 193.151.221.65   # RU  AS59559   Elektronnyj Yugansk Ltd
-193.187.156.148  # RU  AS209393  OOO Dontel
+193.151.222.218  # RU  AS59559   Elektronnyj Yugansk Ltd
 193.194.98.50    # RU  AS48123   MTS PJSC
 193.228.132.248  # UA  AS196705  Ardinvest LTD
-193.233.113.227  # FI  AS215826  Partner Hosting LTD
-193.233.154.244  # RU  AS49954   Progress Technology LLC
+193.232.40.79    # NL  AS62240   Clouvider
+193.232.161.99   # RU  AS208413  RubyNet LLC
 193.233.250.184  # RU  AS216246  Aeza Group LLC
-193.242.105.57   # RU  AS51200   LLC Digital Dialogue-Nets
-193.242.105.92   # RU  AS51200   LLC Digital Dialogue-Nets
+193.242.105.61   # RU  AS51200   LLC Digital Dialogue-Nets
 193.242.149.209  # RU  AS58314   SvyazResurs-Kuban, LLC
-193.242.170.107  # RU  AS57250   Ru.Net Ltd.
 194.0.113.10     # RU  AS12389   PJSC Rostelecom
 194.4.149.241    # RU  AS12494   OOO "Post ltd"
 194.28.194.243   # RU  AS33991   Igra-Service LLC
@@ -1504,18 +1573,22 @@
 194.67.59.26     # RU  AS3216    PJSC "Vimpelcom"
 194.67.59.27     # RU  AS3216    PJSC "Vimpelcom"
 194.67.93.188    # RU  AS197695  Domain names registrar REG.RU, Ltd
+194.79.5.180     # RU  AS42742   InterkamService LLC
 194.85.22.1      # RU  AS57658   Joint Stock Company "AUTOASSISTANCE"
 194.85.210.50    # RU  AS51200   LLC Digital Dialogue-Nets
 194.85.211.7     # RU  AS51200   LLC Digital Dialogue-Nets
 194.105.220.2    # RU  AS6820    Communications Informatics Ltd.
+194.135.123.68   # RU  AS25513   PJSC Moscow city telephone network
+194.150.234.15   # RU  AS206873  GalaxyStar LLC
 194.154.92.163   # RU  AS3216    PJSC "Vimpelcom"
 194.186.110.18   # RU  AS3216    PJSC "Vimpelcom"
 194.186.195.209  # RU  AS3216    PJSC "Vimpelcom"
+194.186.213.202  # RU  AS3216    PJSC "Vimpelcom"
 194.186.213.231  # RU  AS3216    PJSC "Vimpelcom"
-194.190.1.192    # RU  AS199730  MS-TELECOM LLC
 194.190.25.130   # RU  AS49925   LLC South Networks
 194.190.115.44   # RU  AS51230   Cifrabar Telekom LLC
 194.190.198.140  # RU  AS204272  ASARTA LLC
+194.190.211.117  # RU  AS49505   JSC Selectel
 194.226.181.16   # RU  AS201302  LLC "VOLNA"
 194.226.181.17   # RU  AS201302  LLC "VOLNA"
 194.226.181.18   # RU  AS201302  LLC "VOLNA"
@@ -1528,12 +1601,12 @@
 195.2.78.191     # RU  AS48282   Hosting technology LTD
 195.2.79.165     # RU  AS48282   Hosting technology LTD
 195.2.84.198     # RU  AS48282   Hosting technology LTD
-195.9.34.73      # RU  AS25513   PJSC Moscow city telephone network
 195.34.242.172   # RU  AS8570    PJSC Rostelecom
 195.34.243.30    # RU  AS8570    PJSC Rostelecom
 195.46.106.241   # RU  AS12389   PJSC Rostelecom
+195.46.183.146   # RU  AS3216    PJSC "Vimpelcom"
 195.64.156.169   # RU  AS47586   Business Svyaz
-195.68.240.76    # RU  AS57233   Kompanon LLC.
+195.68.240.81    # RU  AS57233   Kompanon LLC.
 195.88.112.94    # UA  AS196705  Ardinvest LTD
 195.88.178.65    # RU  AS49098   Studiya NOVA LLC
 195.91.217.34    # RU  AS31363   JSC "ER-Telecom Holding"
@@ -1541,85 +1614,74 @@
 195.93.165.212   # RU  AS44266   TEHNO Limited Company
 195.112.228.230  # RU  AS5573    PJSC Rostelecom
 195.122.253.45   # RU  AS8359    MTS PJSC
-195.133.217.110  # RU  AS29226   JSC Mastertel
 195.170.195.202  # RU  AS41275   Lovitel LLC
 195.170.201.21   # RU  -         -
 195.178.197.45   # RU  AS5429    Telecommunications center UMOS, LLC
 195.178.202.142  # RU  AS5429    Telecommunications center UMOS, LLC
-195.206.37.130   # RU  AS8345    JSC "ER-Telecom Holding"
+195.209.127.58   # RU  AS56580   Cybercom Ltd.
 195.216.211.217  # RU  AS44884   Regional Online Systems Ltd.
 195.218.157.226  # RU  AS3216    PJSC "Vimpelcom"
 195.218.159.123  # RU  AS3216    PJSC "Vimpelcom"
 195.225.96.236   # RU  AS212667  RECONN LLC
-195.239.78.15    # RU  AS3216    PJSC "Vimpelcom"
+195.239.80.126   # RU  AS3216    PJSC "Vimpelcom"
 195.239.97.254   # RU  AS3216    PJSC "Vimpelcom"
 212.3.155.8      # RU  AS35125   PJSC Rostelecom. Smolensk branch
 212.19.10.9      # RU  AS8749    JSC "Redcom-lnternet"
+212.22.67.21     # RU  AS204102  LLC SmartGrupp
+212.22.84.70     # RU  AS204102  LLC SmartGrupp
+212.32.192.253   # RU  AS12389   PJSC Rostelecom
+212.32.208.8     # RU  AS12389   PJSC Rostelecom
+212.32.208.94    # RU  AS12389   PJSC Rostelecom
+212.49.102.213   # RU  AS12668   LLC KomTehCentr
 212.55.100.172   # RU  AS12389   PJSC Rostelecom
 212.66.34.56     # UA  AS44539   Redi LLC
-212.66.38.73     # RU  AS44539   Redi LLC
 212.69.109.53    # RU  AS25159   PJSC MegaFon
 212.96.201.88    # RU  AS12389   PJSC Rostelecom
 212.103.118.144  # RU  AS57044   JSC "ER-Telecom Holding"
 212.107.234.114  # RU  AS49293   Digital Tehnology Ltd
-212.107.246.86   # RU  -         -
 212.111.83.248   # RU  AS210063  Company Telecom LLC
 212.124.23.154   # RU  AS24699   PJSC Rostelecom
 212.164.61.234   # RU  AS12389   PJSC Rostelecom
 212.164.179.162  # RU  AS12389   PJSC Rostelecom
-212.164.217.134  # RU  AS12389   PJSC Rostelecom
 212.192.53.182   # RU  AS56534   Comfortel Ltd.
-212.193.31.219   # RU  AS202799  SYSECT D.O.O.
+212.220.0.183    # RU  AS12389   PJSC Rostelecom
 212.220.15.227   # RU  AS12389   PJSC Rostelecom
-212.220.68.202   # RU  AS12389   PJSC Rostelecom
 212.220.83.146   # RU  AS12389   PJSC Rostelecom
+212.232.56.9     # RU  AS197078  Yarnet Ltd
+213.5.26.60      # RU  AS47156   Malnet LTD.
 213.33.130.131   # RU  AS3216    PJSC "Vimpelcom"
 213.33.182.183   # RU  AS3216    PJSC "Vimpelcom"
 213.33.204.130   # RU  AS3216    PJSC "Vimpelcom"
 213.33.209.197   # RU  AS3216    PJSC "Vimpelcom"
-213.59.139.57    # RU  AS200982  Zelenaya Tochka TOMSK LLC
 213.59.151.252   # RU  AS201123  Zelenaya Tochka Ufa LLC
 213.59.165.109   # UA  AS59833   JSC Sevastopol Telekom
 213.59.165.127   # UA  AS59833   JSC Sevastopol Telekom
-213.108.214.162  # RU  AS42765   EXCELLENT SIGNALMAN LLC
-213.110.224.45   # RU  AS31257   Orion Telecom LLC
 213.138.85.102   # RU  AS15774   Limited Liability Company "TTK-Svyaz"
-213.141.143.10   # RU  AS12714   PJSC MegaFon
 213.177.100.74   # RU  AS12389   PJSC Rostelecom
+213.177.102.141  # RU  AS12389   PJSC Rostelecom
 213.187.120.23   # RU  AS25592   NETIS Telecom LLC
 213.217.2.242    # RU  AS213681  IE Batov Aleksandr Aleksandrovich
 213.219.194.157  # RU  AS12695   LLC Digital Network
 213.221.44.60    # RU  AS3216    PJSC "Vimpelcom"
+213.222.233.132  # RU  AS48176   MTS PJSC
 213.222.233.211  # RU  AS48176   MTS PJSC
 213.226.113.156  # RU  -         -
 213.228.99.229   # RU  AS12389   PJSC Rostelecom
+213.234.5.66     # RU  AS39442   JSC RDE "Unico"
 213.234.9.218    # RU  AS39442   JSC RDE "Unico"
 213.234.11.10    # RU  AS39442   JSC RDE "Unico"
 217.8.226.227    # RU  AS8359    MTS PJSC
 217.9.146.197    # RU  AS12389   PJSC Rostelecom
 217.21.210.119   # RU  AS28775   OOO TRANSTELECOM
 217.24.185.231   # RU  AS28890   INSYS ISP
-217.25.82.19     # RU  AS197960  LIMITED LIABILITY COMPANY "INTERNET SERVICE PROVIDER "MEGA"
-217.25.82.52     # RU  AS197960  LIMITED LIABILITY COMPANY "INTERNET SERVICE PROVIDER "MEGA"
 217.25.82.55     # RU  AS197960  LIMITED LIABILITY COMPANY "INTERNET SERVICE PROVIDER "MEGA"
 217.25.82.76     # RU  AS197960  LIMITED LIABILITY COMPANY "INTERNET SERVICE PROVIDER "MEGA"
-217.25.82.85     # RU  AS197960  LIMITED LIABILITY COMPANY "INTERNET SERVICE PROVIDER "MEGA"
 217.25.82.89     # RU  AS197960  LIMITED LIABILITY COMPANY "INTERNET SERVICE PROVIDER "MEGA"
-217.25.82.113    # RU  AS197960  LIMITED LIABILITY COMPANY "INTERNET SERVICE PROVIDER "MEGA"
-217.25.82.144    # RU  AS197960  LIMITED LIABILITY COMPANY "INTERNET SERVICE PROVIDER "MEGA"
-217.25.82.162    # RU  AS197960  LIMITED LIABILITY COMPANY "INTERNET SERVICE PROVIDER "MEGA"
-217.25.82.188    # RU  AS197960  LIMITED LIABILITY COMPANY "INTERNET SERVICE PROVIDER "MEGA"
-217.25.82.195    # RU  AS197960  LIMITED LIABILITY COMPANY "INTERNET SERVICE PROVIDER "MEGA"
-217.25.82.198    # RU  AS197960  LIMITED LIABILITY COMPANY "INTERNET SERVICE PROVIDER "MEGA"
-217.25.82.201    # RU  AS197960  LIMITED LIABILITY COMPANY "INTERNET SERVICE PROVIDER "MEGA"
-217.25.82.205    # RU  AS197960  LIMITED LIABILITY COMPANY "INTERNET SERVICE PROVIDER "MEGA"
-217.25.82.208    # RU  AS197960  LIMITED LIABILITY COMPANY "INTERNET SERVICE PROVIDER "MEGA"
 217.25.83.12     # RU  AS197960  LIMITED LIABILITY COMPANY "INTERNET SERVICE PROVIDER "MEGA"
 217.25.83.85     # RU  AS197960  LIMITED LIABILITY COMPANY "INTERNET SERVICE PROVIDER "MEGA"
 217.25.83.105    # RU  AS197960  LIMITED LIABILITY COMPANY "INTERNET SERVICE PROVIDER "MEGA"
 217.25.83.144    # RU  AS197960  LIMITED LIABILITY COMPANY "INTERNET SERVICE PROVIDER "MEGA"
 217.25.83.162    # RU  AS197960  LIMITED LIABILITY COMPANY "INTERNET SERVICE PROVIDER "MEGA"
-217.25.83.178    # RU  AS197960  LIMITED LIABILITY COMPANY "INTERNET SERVICE PROVIDER "MEGA"
 217.25.83.182    # RU  AS197960  LIMITED LIABILITY COMPANY "INTERNET SERVICE PROVIDER "MEGA"
 217.25.83.200    # RU  AS197960  LIMITED LIABILITY COMPANY "INTERNET SERVICE PROVIDER "MEGA"
 217.25.83.201    # RU  AS197960  LIMITED LIABILITY COMPANY "INTERNET SERVICE PROVIDER "MEGA"
@@ -1627,16 +1689,20 @@
 217.25.83.205    # RU  AS197960  LIMITED LIABILITY COMPANY "INTERNET SERVICE PROVIDER "MEGA"
 217.25.83.216    # RU  AS197960  LIMITED LIABILITY COMPANY "INTERNET SERVICE PROVIDER "MEGA"
 217.25.83.225    # RU  AS197960  LIMITED LIABILITY COMPANY "INTERNET SERVICE PROVIDER "MEGA"
-217.25.83.237    # RU  AS197960  LIMITED LIABILITY COMPANY "INTERNET SERVICE PROVIDER "MEGA"
 217.25.83.243    # RU  AS197960  LIMITED LIABILITY COMPANY "INTERNET SERVICE PROVIDER "MEGA"
 217.25.83.245    # RU  AS197960  LIMITED LIABILITY COMPANY "INTERNET SERVICE PROVIDER "MEGA"
 217.25.83.253    # RU  AS197960  LIMITED LIABILITY COMPANY "INTERNET SERVICE PROVIDER "MEGA"
 217.29.184.86    # RU  AS3226    OOO NI
 217.29.190.17    # RU  AS3226    OOO NI
 217.64.146.247   # RU  AS59815   Kompeatelecom Ltd.
+217.72.3.149     # RU  AS50299   Thyphone Communications LLC
+217.76.44.36     # RU  AS16143   OOO NIIR-RadioNet
 217.115.87.186   # RU  AS29648   PJSC MegaFon
 217.117.186.88   # RU  AS207384  OOO Negotsiant
 217.149.181.22   # RU  AS39442   JSC RDE "Unico"
 217.150.37.249   # RU  AS20485   Joint Stock Company TransTeleCom
+217.150.39.121   # RU  AS20485   Joint Stock Company TransTeleCom
 217.150.47.21    # RU  AS20485   Joint Stock Company TransTeleCom
+217.197.232.62   # RU  AS24739   SEVEREN TELECOM
+217.199.232.21   # RU  AS25299   Kompeatelecom Ltd.
 217.199.232.177  # RU  AS25299   Kompeatelecom Ltd.

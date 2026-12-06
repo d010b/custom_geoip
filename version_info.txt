@@ -1,10 +1,10 @@
 # GeoIP Databases Information
-Last Update: 2026-12-05 01:08:17
+Last Update: 2026-12-06 01:08:14
 Server: vm4637737.firstbyte.club
 User: root
 
 ## Files:
-- geoip.dat: 1M (MD5: 4f3c75aece9f30920b0f1fce2e18aa85)
-- geosite.dat: 45M (MD5: 5f7b259804fb6a36ffd074a9df5d4417)
-- russian_attackers_final.txt: 83K (MD5: 43f4404fbb947fb5c7cfd36d2fd1ba6b)
-- custom_geoip.dat: 71K (MD5: e853e0fae70e4f9422cb767b2eab8d61)
+- geoip.dat: 1M (MD5: 72589084c5299786a5776c7d9d80318b)
+- geosite.dat: 45M (MD5: f08b621d2ecac6016e2892a61363c148)
+- russian_attackers_final.txt: 85K (MD5: 1434a2c8c59b196743e7deb4f4bc4b12)
+- custom_geoip.dat: 72K (MD5: de802a669262edfc13d7dc6a99f8efc6)
