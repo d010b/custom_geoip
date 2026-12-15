@@ -1,62 +1,79 @@
-"We’ve added new categories to help: 'whitelist' , 'max'  and platform-specific tags for 'avito', 'wb', 'ozon', and 'sber' — making it easier to filter and manage entries by key sources."
-Custom GeoIP Blacklist for Xray
-Lean GeoIP and Geosite datasets are now available for download — stripped of all unnecessary content, offering a minimal, purpose-built alternative for users who value precision
-This repository provides a specialized custom_geoip.dat file designed to enhance server security and prevent automated scanning. It focuses on blocking malicious traffic, specifically targeting IP addresses associated with active attacks and probes.
-Purpose
-The primary goal of this project is to provide a reliable blacklist for Xray-core users. 
+# custom_geoip — русский whitelist и облегчённые GeoIP/Geosite датасеты для Xray
 
-Content
-File: custom_geoip.dat
-Category: firehol (Aggregated list of attacking IPs)
-Update Frequency: [Weekly]
-Usage in Xray
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Auto-update](https://img.shields.io/badge/update-weekly-brightgreen)](https://github.com/d010b/custom_geoip)
 
-To use this blacklist, download the .dat file to your Xray assets directory (usually where the xray binary or geoip.dat is located) and add the following rule to your routing configuration:
+Специализированный репозиторий с облегчёнными датасетами **GeoIP** и **Geosite**, а также с **белыми списками сетей (whitelist) для сотовых операторов РФ**, собранными в файле `whitelist_url.txt`. Проект предназначен для пользователей, которым важна точность и минимальный размер датасетов, а также для блокировки вредоносного трафика и автоматического сканирования серверов.
 
-###  JSON
+**Ключевые слова:** whitelist РФ, белый список сотовых операторов, GeoIP Xray, Geosite Xray, custom_geoip.dat, whitelist_url.txt, блокировка сканеров, firehol, облегчённые датасеты, Xray-core, маршрутизация.
 
-```json
-{
-  "rules": [
-    {
-      "type": "field",
-      "outboundTag": "block",
-      "source": [
-        "ext:custom_geoip.dat:firehol"
-      ]
-    },
-    {
-      "type": "field",
-      "outboundTag": "block",
-      "ip": [
-        "ext:custom_geoip.dat:firehol"
-      ]
-    }
-  ]
-}
-```
-The `source` rule blocks incoming traffic originating from the specified IP addresses.
-The `ip` rule blocks outgoing traffic destined for the specified IP addresses.
+---
 
-When used together, these rules ensure bidirectional blocking for all IP addresses contained in the firehol list.
+## Содержание
 
+- [Что такое whitelist_url.txt и зачем он нужен](#что-такое-whitelist_urltxt-и-зачем-он-нужен)
+- [Категории датасетов](#категории-датасетов)
+- [Установка и использование](#установка-и-использование)
+- [Пример конфигурации маршрутизации](#пример-конфигурации-маршрутизации)
+- [Прямые ссылки для скачивания](#прямые-ссылки-для-скачивания)
+- [Частота обновления](#частота-обновления)
+- [Лицензия](#лицензия)
 
-Direct Download
-You can use the following link to automate updates or manual downloads:
-https://raw.githubusercontent.com/d010b/custom_geoip/main/custom_geoip.dat
-```json
-  categories:
-    - "firehol"
-    - "whitelist"
-    - "max"
-    - "avito"
-    - "wb"
-    - "ozon"
-    - "sber"
-    - "geo-detect"
- ```
+---
 
-Using full files, which often weigh tens of megabytes, overloads the RAM at startup. The geoip.dat and geosite.dat files, free of unnecessary content…
+## Что такое whitelist_url.txt и зачем он нужен
+
+Файл `whitelist_url.txt` содержит **белые списки IP-адресов и диапазонов, используемых сотовыми операторами**. Эти списки позволяют:
+
+- **Направлять трафик к российским ресурсам напрямую (direct)**, минуя проксирование — это снижает нагрузку на прокси-сервер и ускоряет доступ к локальным сервисам.
+- **Исключать из проксирования трафик, который и так доступен в РФ**, что особенно важно для пользователей мобильных операторов.
+- **Использовать категорию `whitelist` в GeoIP-датасете** для построения правил маршрутизации.
+
+Категория `whitelist` входит в состав `filtered/geoip.dat` и `custom_geoip.dat`. В файле `whitelist_url.txt` собраны актуальные диапазоны, которые автоматически обновляются.
+
+> **Важно:** файл `whitelist_url.txt` — это исходный список URL/IP-диапазонов, на основе которого формируется категория `whitelist` в GeoIP-датасете. Для использования достаточно категории `geoip:whitelist`.
+
+### Отличие от других источников
+
+В отличие от большинства сторонних whitelist-списков, данный проект обеспечивает **максимальное соответствие реальным диапазонам сотовых операторов РФ** и не содержит фейковых диапазонов, сгенерированных при помощи ИИ или фантазии автора. Списки формируются на основе фактических данных и регулярно верифицируются, что минимизирует попадание в датасет несуществующих или неактуальных IP-диапазонов.
+
+---
+
+## Категории датасетов
+
+### GeoIP (`filtered/geoip.dat`)
+
+| Категория | Назначение |
+|---|---|
+| `whitelist` | **Белые списки сотовых операторов РФ** (на основе `whitelist_url.txt`) |
+| `firehol` | Агрегированный список атакующих IP (блокировка сканеров) |
+| `max` | Дополнительная категория для прямого маршрута |
+| `avito`, `wb`, `ozon`, `sber` | Платформенные теги для российских сервисов |
+| `geo-detect` | Определение геолокации |
+| `ru`, `ru-blocked`, `ru-blocked-community` | Российские и заблокированные в РФ ресурсы |
+| `cloudflare`, `cloudfront`, `ddos-guard`, `google`, `facebook`, `netflix`, `telegram`, `twitter`, `yandex`, `tor`, `private`, `re-filter`, `ruhack` | Прочие категории |
+
+### Geosite (`filtered/geosite.dat`)
+
+Доступные категории включают: `category-ru`, `tiktok`, `category-media-ru`, `vk`, `meta`, `yandex`, `zoom`, `win-spy`, `category-ai-chat-!cn`, `tld-ru`, `youtube`, `ru-available-only-inside`, `steam`, `whatsapp`, `category-ads-all`, `private`, `roblox`, `ru-blocked-all`, `wildberries`, `ozon`, `avito`, `category-bank-ru`, `category-gov-ru`, `category-anticensorship`, `telegram`, `instagram`, `category-ecommerce-ru`, `category-ip-geo-detect` и другие.
+
+---
+
+## Установка и использование
+
+1. Скачайте `filtered/geoip.dat` и `filtered/geosite.dat` (или `custom_geoip.dat`) в директорию assets вашего софта.
+2. Добавьте правила маршрутизации в конфигурацию.
+3. Для автоматических обновлений используйте прямые ссылки (см. ниже).
+
+Прямые ссылки для скачивания
+GeoIP (filtered): https://raw.githubusercontent.com/d010b/custom_geoip/main/filtered/geoip.dat
+
+Geosite (filtered): https://raw.githubusercontent.com/d010b/custom_geoip/main/filtered/geosite.dat
+
+custom_geoip.dat: https://raw.githubusercontent.com/d010b/custom_geoip/main/custom_geoip.dat
+
+Исходный whitelist: https://raw.githubusercontent.com/d010b/custom_geoip/main/whitelist_url.txt
+
 
 geosite:
 
@@ -143,51 +160,6 @@ url:
     - "ruhack"
     - "geo-detect"
  ```
-  ```json
-{
-  "routing": {
-"domainStrategy": "IPOnDemand",
-    "rules": [
-      {
-        // RULE 1: Block "bad" IPs (FireHOL) for !!!!Server!!!!
-        // If the incoming IP falls into the firehol category,
-        // the connection is immediately blocked (blackhole).
-        "type": "field",
-        "outboundTag": "block",
-        "source":  [
-        "geoip:firehol"
-      ]
-      },
-      {
-        // RULE 2: Whitelist direct for client or BLOCK for server
-        // If the destination IP falls into the whitelist category,
-        // traffic is sent directly, bypassing the proxy.
-        // This is useful to avoid proxying traffic to the Russian whitelist.
-        "type": "field",
-        "ip": ["geoip:whitelist"],
-        "outboundTag": "direct"
-      },
-      {
-        "type": "field",
-        "ip": ["geoip:max"],
-        "outboundTag": "direct"
-      }
-      // ... other rules
-    ],
-    
-    "outbounds": [
-      // Nothing will work without these lines
-      {
-        "tag": "direct",
-        "protocol": "freedom"
-      },
-      {
-        "tag": "block",
-        "protocol": "blackhole"
-      }
-    ]
-  }
-}
-  ```
+ 
 License
 This project is licensed under the MIT License
