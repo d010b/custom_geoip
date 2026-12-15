@@ -1,11 +1,11 @@
-# custom_geoip — русский whitelist и облегчённые GeoIP/Geosite датасеты для Xray
+# custom_geoip — русский whitelist и облегчённые GeoIP/Geosite датасеты
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Auto-update](https://img.shields.io/badge/update-weekly-brightgreen)](https://github.com/d010b/custom_geoip)
 
 Специализированный репозиторий с облегчёнными датасетами **GeoIP** и **Geosite**, а также с **белыми списками сетей (whitelist) для сотовых операторов РФ**, собранными в файле `whitelist_url.txt`. Проект предназначен для пользователей, которым важна точность и минимальный размер датасетов, а также для блокировки вредоносного трафика и автоматического сканирования серверов.
 
-**Ключевые слова:** whitelist РФ, белый список сотовых операторов, GeoIP Xray, Geosite Xray, custom_geoip.dat, whitelist_url.txt, блокировка сканеров, firehol, облегчённые датасеты, Xray-core, маршрутизация.
+**Ключевые слова:** whitelist РФ, белый список сотовых операторов, GeoIP Xray, Geosite Xray, custom_geoip.dat, whitelist_url.txt, облегчённые датасеты, Xray-core, маршрутизация.
 
 ---
 
